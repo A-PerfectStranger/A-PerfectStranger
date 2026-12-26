@@ -3625,5 +3625,1175 @@
     "author": "Washington Irving",
     "book": "Tales of a Traveller",
     "year": 1824
+  },
+  {
+    "id": 404,
+    "quote": "Era inevitable: el olor de las almendras amargas le recordaba siempre el destino de los amores contrariados.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Gabriel García Márquez",
+    "book": "El amor en los tiempos del cólera",
+    "year": 1985
+  },
+  {
+    "id": 405,
+    "quote": "El universo (que otros llaman la Biblioteca) se compone de un número indefinido, y tal vez infinito, de galerías hexagonales, con vastos pozos de ventilación en el medio, cercados por barandas bajísimas.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Jorge Luis Borges",
+    "book": "Ficciones",
+    "year": 1944
+  },
+  {
+    "id": 406,
+    "quote": "¿Encontraría a la Maga?",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Julio Cortázar",
+    "book": "Rayuela",
+    "year": 1963
+  },
+  {
+    "id": 407,
+    "quote": "Barrabás llegó a la familia por vía marítima...",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Isabel Allende",
+    "book": "La casa de los espíritus",
+    "year": 1982
+  },
+  {
+    "id": 408,
+    "quote": "Vine a Comala porque me dijeron que acá vivía mi padre, un tal Pedro Páramo.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Juan Rulfo",
+    "book": "Pedro Páramo",
+    "year": 1955
+  },
+  {
+    "id": 409,
+    "quote": "Es tan corto el amor, y es tan largo el olvido.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Pablo Neruda",
+    "book": "Veinte poemas de amor y una canción desesperada",
+    "year": 1924
+  },
+  {
+    "id": 410,
+    "quote": "Todas íbamos a ser reinas, de cuatro reinos sobre el mar: Rosalía con Efigenia y Lucila con Soledad.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Gabriela Mistral",
+    "book": "Tala",
+    "year": 1938
+  },
+  {
+    "id": 411,
+    "quote": "¿En qué momento se había jodido el Perú?",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Mario Vargas Llosa",
+    "book": "Conversación en La Catedral",
+    "year": 1969
+  },
+  {
+    "id": 412,
+    "quote": "Verde que te quiero verde. Verde viento. Verdes ramas.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Federico García Lorca",
+    "book": "Romancero gitano",
+    "year": 1928
+  },
+  {
+    "id": 413,
+    "quote": "La soledad es el fondo último de la condición humana.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Octavio Paz",
+    "book": "El laberinto de la soledad",
+    "year": 1950
+  },
+  {
+    "id": 414,
+    "quote": "Los pocillos eran seis: dos rojos, dos negros, dos verdes, y además importados, irrompibles, modernos.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Mario Benedetti",
+    "book": "Montevideanos",
+    "year": 1959
+  },
+  {
+    "id": 415,
+    "quote": "Bastará decir que soy Juan Pablo Castel, el pintor que mató a María Iribarne;",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Ernesto Sabato",
+    "book": "El túnel",
+    "year": 1948
+  },
+  {
+    "id": 416,
+    "quote": "LEES ESE ANUNCIO: UNA OFERTA DE ESA NATURALEZA no se hace todos los días.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Carlos Fuentes",
+    "book": "Aura",
+    "year": 1962
+  },
+  {
+    "id": 417,
+    "quote": "Dicen que Tita era tan sensible que desde que estaba en el vientre de mi bisabuela lloraba y lloraba cuando esta picaba cebolla;",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Laura Esquivel",
+    "book": "Como agua para chocolate",
+    "year": 1989
+  },
+  {
+    "id": 418,
+    "quote": "Quiero escarbar la tierra con los dientes, quiero apartar la tierra parte a parte a dentelladas secas y calientes.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Miguel Hernández",
+    "book": "El rayo que no cesa",
+    "year": 1936
+  },
+  {
+    "id": 419,
+    "quote": "solo se ve bien con el corazón. Lo esencial es invisible para los ojos.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Antoine de Saint-Exupéry",
+    "book": "El principito",
+    "year": 1943
+  },
+  {
+    "id": 420,
+    "quote": "Hay que imaginarse a Sísifo dichoso.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Albert Camus",
+    "book": "El mito de Sísifo",
+    "year": 1942
+  },
+  {
+    "id": 421,
+    "quote": "Aquella noche, el ciego soñó que estaba ciego.",
+    "lang": "es",
+    "original_lang": "pt",
+    "author": "José Saramago",
+    "book": "Ensayo sobre la ceguera",
+    "year": 1995
+  },
+  {
+    "id": 422,
+    "quote": "El saber se puede comunicar, pero la sabiduría no.",
+    "lang": "es",
+    "original_lang": "de",
+    "author": "Hermann Hesse",
+    "book": "Siddhartha",
+    "year": 1922
+  },
+  {
+    "id": 423,
+    "quote": "Los libros no se han hecho para que creamos lo que dicen, sino para que los analicemos.",
+    "lang": "es",
+    "original_lang": "it",
+    "author": "Umberto Eco",
+    "book": "El nombre de la rosa",
+    "year": 1980
+  },
+  {
+    "id": 424,
+    "quote": "ALL ANIMALS ARE EQUAL BUT SOME ANIMALS ARE MORE EQUAL THAN OTHERS",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "George Orwell",
+    "book": "Animal Farm",
+    "year": 1945
+  },
+  {
+    "id": 425,
+    "quote": "One cannot think well, love well, sleep well, if one has not dined well.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Virginia Woolf",
+    "book": "A Room of One’s Own",
+    "year": 1929
+  },
+  {
+    "id": 426,
+    "quote": "Not all those who wander are lost;",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "J. R. R. Tolkien",
+    "book": "The Fellowship of the Ring",
+    "year": 1954
+  },
+  {
+    "id": 427,
+    "quote": "So we beat on, boats against the current, borne back ceaselessly into the past.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "F. Scott Fitzgerald",
+    "book": "The Great Gatsby",
+    "year": 1925
+  },
+  {
+    "id": 428,
+    "quote": "A man can be destroyed but not defeated.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Ernest Hemingway",
+    "book": "The Old Man and the Sea",
+    "year": 1952
+  },
+  {
+    "id": 429,
+    "quote": "Freeing yourself was one thing; claiming ownership of that freed self was another.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Toni Morrison",
+    "book": "Beloved",
+    "year": 1987
+  },
+  {
+    "id": 430,
+    "quote": "books are a uniquely portable magic.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Stephen King",
+    "book": "On Writing",
+    "year": 2000
+  },
+  {
+    "id": 431,
+    "quote": "IT WAS A PLEASURE TO BURN",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Ray Bradbury",
+    "book": "Fahrenheit 451",
+    "year": 1953
+  },
+  {
+    "id": 432,
+    "quote": "Further up and further in!",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "C. S. Lewis",
+    "book": "The Last Battle",
+    "year": 1956
+  },
+  {
+    "id": 433,
+    "quote": "Time is an illusion. Lunchtime doubly so.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Douglas Adams",
+    "book": "The Hitchhiker’s Guide to the Galaxy",
+    "year": 1979
+  },
+  {
+    "id": 434,
+    "quote": "Yo nací libre, y para poder vivir libre escogí la soledad de los campos.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Miguel de Cervantes",
+    "book": "Don Quijote de la Mancha",
+    "year": 1605
+  },
+  {
+    "id": 435,
+    "quote": "una golondrina sola no hace verano.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Miguel de Cervantes",
+    "book": "Don Quijote de la Mancha",
+    "year": 1605
+  },
+  {
+    "id": 436,
+    "quote": "el hacer bien a villanos es echar agua en la mar.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Miguel de Cervantes",
+    "book": "Don Quijote de la Mancha",
+    "year": 1605
+  },
+  {
+    "id": 437,
+    "quote": "la verdad adelgaza y no quiebra, y siempre anda sobre la mentira como el aceite sobre el agua.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Miguel de Cervantes",
+    "book": "Don Quijote de la Mancha, segunda parte",
+    "year": 1615
+  },
+  {
+    "id": 438,
+    "quote": "la sangre se hereda y la virtud se aquista, y la virtud vale por sí sola lo que la sangre no vale.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Miguel de Cervantes",
+    "book": "Don Quijote de la Mancha, segunda parte",
+    "year": 1615
+  },
+  {
+    "id": 439,
+    "quote": "La mejor salsa del mundo es la hambre; y como ésta no falta a los pobres, siempre comen con gusto.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Miguel de Cervantes",
+    "book": "Don Quijote de la Mancha, segunda parte",
+    "year": 1615
+  },
+  {
+    "id": 440,
+    "quote": "Por una mirada, un mundo; Por una sonrisa, un cielo; Por un beso... ¡yo no sé Qué te diera por un beso!",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Gustavo Adolfo Bécquer",
+    "book": "Rimas",
+    "year": 1871
+  },
+  {
+    "id": 441,
+    "quote": "Al brillar un relámpago nacemos, Y aún dura su fulgor cuando morimos: ¡Tan corto es el vivir!",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Gustavo Adolfo Bécquer",
+    "book": "Rimas",
+    "year": 1871
+  },
+  {
+    "id": 442,
+    "quote": "el alma que hablar puede con los ojos, También puede besar con la mirada.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Gustavo Adolfo Bécquer",
+    "book": "Rimas",
+    "year": 1871
+  },
+  {
+    "id": 443,
+    "quote": "Hoy la tierra y los cielos me sonríen; Hoy llega al fondo de mi alma el sol;",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Gustavo Adolfo Bécquer",
+    "book": "Rimas",
+    "year": 1871
+  },
+  {
+    "id": 444,
+    "quote": "Mi vida es un erial: Flor que toco se deshoja;",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Gustavo Adolfo Bécquer",
+    "book": "Rimas",
+    "year": 1871
+  },
+  {
+    "id": 445,
+    "quote": "Yo voy soñando caminos de la tarde.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Antonio Machado",
+    "book": "Poesías completas",
+    "year": 1917
+  },
+  {
+    "id": 446,
+    "quote": "Todo pasa y todo queda; pero lo nuestro es pasar, pasar haciendo caminos, caminos sobre la mar.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Antonio Machado",
+    "book": "Poesías completas",
+    "year": 1917
+  },
+  {
+    "id": 447,
+    "quote": "Mi corazón espera también, hacia la luz y hacia la vida, otro milagro de la primavera.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Antonio Machado",
+    "book": "Poesías completas",
+    "year": 1917
+  },
+  {
+    "id": 448,
+    "quote": "Bueno es saber que los vasos nos sirven para beber; lo malo es que no sabemos para qué sirve la sed.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Antonio Machado",
+    "book": "Poesías completas",
+    "year": 1917
+  },
+  {
+    "id": 449,
+    "quote": "La verdad es lo que es, y sigue siendo verdad aunque se piense al revés.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Antonio Machado",
+    "book": "Poesías completas",
+    "year": 1917
+  },
+  {
+    "id": 450,
+    "quote": "Una de las dos Españas ha de helarte el corazón.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Antonio Machado",
+    "book": "Poesías completas",
+    "year": 1917
+  },
+  {
+    "id": 451,
+    "quote": "En el corazón tenía la espina de una pasión; logré arrancármela un día: ya no siento el corazón.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Antonio Machado",
+    "book": "Poesías completas",
+    "year": 1917
+  },
+  {
+    "id": 452,
+    "quote": "Nunca perseguí la gloria ni dejar en la memoria de los hombres mi canción;",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Antonio Machado",
+    "book": "Poesías completas",
+    "year": 1917
+  },
+  {
+    "id": 453,
+    "quote": "La luna vino a la fragua con su polisón de nardos.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Federico García Lorca",
+    "book": "Romancero gitano",
+    "year": 1928
+  },
+  {
+    "id": 454,
+    "quote": "La noche se puso íntima como una pequeña plaza.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Federico García Lorca",
+    "book": "Romancero gitano",
+    "year": 1928
+  },
+  {
+    "id": 455,
+    "quote": "El barco sobre la mar y el caballo en la montaña.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Federico García Lorca",
+    "book": "Romancero gitano",
+    "year": 1928
+  },
+  {
+    "id": 456,
+    "quote": "yo ya no soy yo, ni mi casa es ya mi casa.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Federico García Lorca",
+    "book": "Romancero gitano",
+    "year": 1928
+  },
+  {
+    "id": 457,
+    "quote": "Los caballos negros son. Las herraduras son negras.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Federico García Lorca",
+    "book": "Romancero gitano",
+    "year": 1928
+  },
+  {
+    "id": 458,
+    "quote": "Las piquetas de los gallos cavan buscando la aurora, cuando por el monte oscuro baja Soledad Montoya.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Federico García Lorca",
+    "book": "Romancero gitano",
+    "year": 1928
+  },
+  {
+    "id": 459,
+    "quote": "El mar es El Lucifer del azul. El cielo caído Por querer ser la luz.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Federico García Lorca",
+    "book": "Libro de poemas",
+    "year": 1921
+  },
+  {
+    "id": 460,
+    "quote": "La nieve cae de las rosas Pero la del alma queda, Y la garra de los años Hace un sudario con ella.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Federico García Lorca",
+    "book": "Libro de poemas",
+    "year": 1921
+  },
+  {
+    "id": 461,
+    "quote": "La vida es una nebulosa.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Miguel de Unamuno",
+    "book": "Niebla",
+    "year": 1914
+  },
+  {
+    "id": 462,
+    "quote": "El amor es un éxtasis; nos saca de nosotros mismos",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Miguel de Unamuno",
+    "book": "Niebla",
+    "year": 1914
+  },
+  {
+    "id": 463,
+    "quote": "el azar es el íntimo ritmo del mundo, el azar es el alma de la poesía.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Miguel de Unamuno",
+    "book": "Niebla",
+    "year": 1914
+  },
+  {
+    "id": 464,
+    "quote": "el que viaja mucho va huyendo de cada lugar que deja y no buscando cada lugar a que llega.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Miguel de Unamuno",
+    "book": "Niebla",
+    "year": 1914
+  },
+  {
+    "id": 465,
+    "quote": "La ciencia del ritmo son las matemáticas; la expresión sensible del amor es la música.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Miguel de Unamuno",
+    "book": "Niebla",
+    "year": 1914
+  },
+  {
+    "id": 466,
+    "quote": "La envidia es mil veces más terrible que el hambre, porque es hambre espiritual.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Miguel de Unamuno",
+    "book": "Del sentimiento trágico de la vida",
+    "year": 1913
+  },
+  {
+    "id": 467,
+    "quote": "El mundo se hace para la conciencia, para cada conciencia.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Miguel de Unamuno",
+    "book": "Del sentimiento trágico de la vida",
+    "year": 1913
+  },
+  {
+    "id": 468,
+    "quote": "creer en Dios es en cierto modo crearle, aunque Él nos cree antes.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Miguel de Unamuno",
+    "book": "Del sentimiento trágico de la vida",
+    "year": 1913
+  },
+  {
+    "id": 469,
+    "quote": "Yo nací un día que Dios estuvo enfermo.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "César Vallejo",
+    "book": "Los heraldos negros",
+    "year": 1919
+  },
+  {
+    "id": 470,
+    "quote": "Me moriré en París con aguacero, un día del cual tengo ya el recuerdo.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "César Vallejo",
+    "book": "Poemas humanos",
+    "year": 1939
+  },
+  {
+    "id": 471,
+    "quote": "Hoy me gusta la vida mucho menos, pero siempre me gusta vivir: ya lo decía.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "César Vallejo",
+    "book": "Poemas humanos",
+    "year": 1939
+  },
+  {
+    "id": 472,
+    "quote": "Los amorosos callan. El amor es el silencio más fino, el más tembloroso, el más insoportable.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Jaime Sabines",
+    "book": "Horal",
+    "year": 1950
+  },
+  {
+    "id": 473,
+    "quote": "Puedo escribir los versos más tristes esta noche.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Pablo Neruda",
+    "book": "Veinte poemas de amor y una canción desesperada",
+    "year": 1924
+  },
+  {
+    "id": 474,
+    "quote": "Me gustas cuando callas porque estás como ausente, y me oyes desde lejos, y mi voz no te toca.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Pablo Neruda",
+    "book": "Veinte poemas de amor y una canción desesperada",
+    "year": 1924
+  },
+  {
+    "id": 475,
+    "quote": "Para que tú me oigas mis palabras se adelgazan a veces como las huellas de las gaviotas en las playas.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Pablo Neruda",
+    "book": "Veinte poemas de amor y una canción desesperada",
+    "year": 1924
+  },
+  {
+    "id": 476,
+    "quote": "Hemos perdido aun este crepúsculo.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Pablo Neruda",
+    "book": "Veinte poemas de amor y una canción desesperada",
+    "year": 1924
+  },
+  {
+    "id": 477,
+    "quote": "Dame la mano y danzaremos; dame la mano y me amarás.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Gabriela Mistral",
+    "book": "Ternura",
+    "year": 1924
+  },
+  {
+    "id": 478,
+    "quote": "Piececitos de niño, azulosos de frío, ¡cómo os ven y no os cubren, Dios mío!",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Gabriela Mistral",
+    "book": "Ternura",
+    "year": 1924
+  },
+  {
+    "id": 479,
+    "quote": "Él pasó con otra; yo le vi pasar.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Gabriela Mistral",
+    "book": "Desolación",
+    "year": 1922
+  },
+  {
+    "id": 480,
+    "quote": "Dos cuerpos frente a frente son a veces dos olas y la noche es océano.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Octavio Paz",
+    "book": "Libertad bajo palabra",
+    "year": 1949
+  },
+  {
+    "id": 481,
+    "quote": "Vientos del pueblo me llevan, vientos del pueblo me arrastran, me esparcen el corazón y me aventan la garganta.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Miguel Hernández",
+    "book": "Viento del pueblo",
+    "year": 1937
+  },
+  {
+    "id": 482,
+    "quote": "He cometido el peor de los pecados que un hombre puede cometer. No he sido feliz.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Jorge Luis Borges",
+    "book": "La moneda de hierro",
+    "year": 1976
+  },
+  {
+    "id": 483,
+    "quote": "Ya no es mágico el mundo. Te han dejado.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Jorge Luis Borges",
+    "book": "El otro, el mismo",
+    "year": 1964
+  },
+  {
+    "id": 484,
+    "quote": "A mis soledades voy, de mis soledades vengo, porque para andar conmigo me bastan mis pensamientos.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Lope de Vega",
+    "book": "La Dorotea",
+    "year": 1632
+  },
+  {
+    "id": 485,
+    "quote": "Quisiera esta tarde divina de octubre pasear por la orilla lejana del mar;",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Alfonsina Storni",
+    "book": "Ocre",
+    "year": 1925
+  },
+  {
+    "id": 486,
+    "quote": "Libertad no conozco sino la libertad de estar preso en alguien cuyo nombre no puedo oír sin escalofrío;",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Luis Cernuda",
+    "book": "La realidad y el deseo",
+    "year": 1936
+  },
+  {
+    "id": 487,
+    "quote": "Yo no soy yo. Soy este que va a mi lado sin yo verlo, que, a veces, voy a ver, y que, a veces olvido.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Juan Ramón Jiménez",
+    "book": "Eternidades",
+    "year": 1918
+  },
+  {
+    "id": 488,
+    "quote": "Compañera usted sabe puede contar conmigo no hasta dos o hasta diez sino contar conmigo",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Mario Benedetti",
+    "book": "Poemas de otros",
+    "year": 1974
+  },
+  {
+    "id": 489,
+    "quote": "Estoy sentado junto a la alcantarilla aguardando a que salgan las ranas.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Juan Rulfo",
+    "book": "El Llano en llamas",
+    "year": 1953
+  },
+  {
+    "id": 490,
+    "quote": "Aquí todo va de mal en peor.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Juan Rulfo",
+    "book": "El Llano en llamas",
+    "year": 1953
+  },
+  {
+    "id": 491,
+    "quote": "De los cerros altos del sur, el de Luvina es el más alto y el más pedregoso.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Juan Rulfo",
+    "book": "El Llano en llamas",
+    "year": 1953
+  },
+  {
+    "id": 492,
+    "quote": "¡Diles que no me maten, Justino!",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Juan Rulfo",
+    "book": "El Llano en llamas",
+    "year": 1953
+  },
+  {
+    "id": 493,
+    "quote": "Hubo un tiempo en que yo pensaba mucho en los axolotl.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Julio Cortázar",
+    "book": "Final del juego",
+    "year": 1956
+  },
+  {
+    "id": 494,
+    "quote": "Había empezado a leer la novela unos días antes.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Julio Cortázar",
+    "book": "Final del juego",
+    "year": 1964
+  },
+  {
+    "id": 495,
+    "quote": "Empiece por romper los espejos de su casa, deje caer los brazos, mire vagamente la pared, olvídese.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Julio Cortázar",
+    "book": "Historias de cronopios y de famas",
+    "year": 1962
+  },
+  {
+    "id": 496,
+    "quote": "The artist is the creator of beautiful things.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Oscar Wilde",
+    "book": "The Picture of Dorian Gray",
+    "year": 1891
+  },
+  {
+    "id": 497,
+    "quote": "To reveal art and conceal the artist is art's aim.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Oscar Wilde",
+    "book": "The Picture of Dorian Gray",
+    "year": 1891
+  },
+  {
+    "id": 498,
+    "quote": "All art is at once surface and symbol.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Oscar Wilde",
+    "book": "The Picture of Dorian Gray",
+    "year": 1891
+  },
+  {
+    "id": 499,
+    "quote": "It is the spectator, and not life, that art really mirrors.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Oscar Wilde",
+    "book": "The Picture of Dorian Gray",
+    "year": 1891
+  },
+  {
+    "id": 500,
+    "quote": "There is no such thing as a moral or an immoral book. Books are well written, or badly written.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Oscar Wilde",
+    "book": "The Picture of Dorian Gray",
+    "year": 1891
+  },
+  {
+    "id": 501,
+    "quote": "The only way to get rid of a temptation is to yield to it.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Oscar Wilde",
+    "book": "The Picture of Dorian Gray",
+    "year": 1891
+  },
+  {
+    "id": 502,
+    "quote": "Children begin by loving their parents; as they grow older they judge them; sometimes they forgive them.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Oscar Wilde",
+    "book": "The Picture of Dorian Gray",
+    "year": 1891
+  },
+  {
+    "id": 503,
+    "quote": "Singularity is almost invariably a clue.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Arthur Conan Doyle",
+    "book": "The Adventures of Sherlock Holmes",
+    "year": 1892
+  },
+  {
+    "id": 504,
+    "quote": "It is, of course, a trifle, but there is nothing so important as trifles.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Arthur Conan Doyle",
+    "book": "The Adventures of Sherlock Holmes",
+    "year": 1892
+  },
+  {
+    "id": 505,
+    "quote": "the more bizarre a thing is the less mysterious it proves to be.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Arthur Conan Doyle",
+    "book": "The Adventures of Sherlock Holmes",
+    "year": 1892
+  },
+  {
+    "id": 506,
+    "quote": "life is infinitely stranger than anything which the mind of man could invent.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Arthur Conan Doyle",
+    "book": "The Adventures of Sherlock Holmes",
+    "year": 1892
+  },
+  {
+    "id": 507,
+    "quote": "Happiness in marriage is entirely a matter of chance.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Jane Austen",
+    "book": "Pride and Prejudice",
+    "year": 1813
+  },
+  {
+    "id": 508,
+    "quote": "Vanity and pride are different things, though the words are often used synonymously.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Jane Austen",
+    "book": "Pride and Prejudice",
+    "year": 1813
+  },
+  {
+    "id": 509,
+    "quote": "My good opinion once lost, is lost forever.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Jane Austen",
+    "book": "Pride and Prejudice",
+    "year": 1813
+  },
+  {
+    "id": 510,
+    "quote": "Till this moment I never knew myself.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Jane Austen",
+    "book": "Pride and Prejudice",
+    "year": 1813
+  },
+  {
+    "id": 511,
+    "quote": "For what do we live, but to make sport for our neighbours, and laugh at them in our turn?",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Jane Austen",
+    "book": "Pride and Prejudice",
+    "year": 1813
+  },
+  {
+    "id": 512,
+    "quote": "Everything’s got a moral, if only you can find it.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Lewis Carroll",
+    "book": "Alice’s Adventures in Wonderland",
+    "year": 1865
+  },
+  {
+    "id": 513,
+    "quote": "Who in the world am I? Ah, THAT’S the great puzzle!",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Lewis Carroll",
+    "book": "Alice’s Adventures in Wonderland",
+    "year": 1865
+  },
+  {
+    "id": 514,
+    "quote": "we’re all mad here. I’m mad. You’re mad.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Lewis Carroll",
+    "book": "Alice’s Adventures in Wonderland",
+    "year": 1865
+  },
+  {
+    "id": 515,
+    "quote": "Gatsby believed in the green light, the orgiastic future that year by year recedes before us.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "F. Scott Fitzgerald",
+    "book": "The Great Gatsby",
+    "year": 1925
+  },
+  {
+    "id": 516,
+    "quote": "Thieves respect property. They merely wish the property to become their property that they may more perfectly respect it.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "G. K. Chesterton",
+    "book": "The Man Who Was Thursday",
+    "year": 1908
+  },
+  {
+    "id": 517,
+    "quote": "The poet is always in revolt.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "G. K. Chesterton",
+    "book": "The Man Who Was Thursday",
+    "year": 1908
+  },
+  {
+    "id": 518,
+    "quote": "There is a wisdom that is woe; but there is a woe that is madness.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Herman Melville",
+    "book": "Moby-Dick",
+    "year": 1851
+  },
+  {
+    "id": 519,
+    "quote": "meditation and water are wedded for ever.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Herman Melville",
+    "book": "Moby-Dick",
+    "year": 1851
+  },
+  {
+    "id": 520,
+    "quote": "there is no quality in this world that is not what it is merely by contrast. Nothing exists in itself.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Herman Melville",
+    "book": "Moby-Dick",
+    "year": 1851
+  },
+  {
+    "id": 521,
+    "quote": "It is very difficult for the prosperous to be humble.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Jane Austen",
+    "book": "Emma",
+    "year": 1815
+  },
+  {
+    "id": 522,
+    "quote": "There is no charm equal to tenderness of heart",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Jane Austen",
+    "book": "Emma",
+    "year": 1815
+  },
+  {
+    "id": 523,
+    "quote": "We live at home, quiet, confined, and our feelings prey upon us.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Jane Austen",
+    "book": "Persuasion",
+    "year": 1818
+  },
+  {
+    "id": 524,
+    "quote": "One does not love a place the less for having suffered in it, unless it has been all suffering",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Jane Austen",
+    "book": "Persuasion",
+    "year": 1818
+  },
+  {
+    "id": 525,
+    "quote": "I was angry with my friend: I told my wrath, my wrath did end. I was angry with my foe: I told it not, my wrath did grow.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "William Blake",
+    "book": "Songs of Innocence and of Experience",
+    "year": 1794
+  },
+  {
+    "id": 526,
+    "quote": "Can I see another's woe, And not be in sorrow too?",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "William Blake",
+    "book": "Songs of Innocence and of Experience",
+    "year": 1794
+  },
+  {
+    "id": 527,
+    "quote": "I have no name; I am but two days old.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "William Blake",
+    "book": "Songs of Innocence and of Experience",
+    "year": 1794
+  },
+  {
+    "id": 528,
+    "quote": "If you want me again look for me under your boot-soles.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Walt Whitman",
+    "book": "Leaves of Grass",
+    "year": 1855
+  },
+  {
+    "id": 529,
+    "quote": "For every atom belonging to me as good belongs to you.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Walt Whitman",
+    "book": "Leaves of Grass",
+    "year": 1855
+  },
+  {
+    "id": 530,
+    "quote": "I exist as I am, that is enough, If no other in the world be aware I sit content, And if each and all be aware I sit content.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Walt Whitman",
+    "book": "Leaves of Grass",
+    "year": 1855
+  },
+  {
+    "id": 531,
+    "quote": "Better to reign in Hell than serve in Heaven.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "John Milton",
+    "book": "Paradise Lost",
+    "year": 1667
+  },
+  {
+    "id": 532,
+    "quote": "Long is the way And hard, that out of Hell leads up to light.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "John Milton",
+    "book": "Paradise Lost",
+    "year": 1667
+  },
+  {
+    "id": 533,
+    "quote": "Awake, arise, or be for ever fallen!",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "John Milton",
+    "book": "Paradise Lost",
+    "year": 1667
   }
 ]
