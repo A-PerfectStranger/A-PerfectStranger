@@ -1,5 +1,5 @@
 <!-- DAILY-QUOTE:START -->
-> *“Los rutinarios razonan con la lógica de los demás.”*
+> *“Hay que comer para vivir y no vivir para comer.”*
 >
-> — **José Ingenieros**, *El hombre mediocre* (1913)
+> — **Molière**, *El avaro* (1668)
 <!-- DAILY-QUOTE:END -->
