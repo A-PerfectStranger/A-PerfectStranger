@@ -1,0 +1,3629 @@
+[
+  {
+    "id": 1,
+    "quote": "Call me Ishmael.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Herman Melville",
+    "book": "Moby-Dick",
+    "year": 1851
+  },
+  {
+    "id": 2,
+    "quote": "En un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempo que vivía un hidalgo de los de lanza en astillero, adarga antigua, rocín flaco y galgo corredor.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Miguel de Cervantes",
+    "book": "Don Quijote de la Mancha",
+    "year": 1605
+  },
+  {
+    "id": 3,
+    "quote": "La suprema felicidad de la vida es la convicción de ser amado; amado por uno mismo, o más bien, amado a pesar de uno mismo.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Victor Hugo",
+    "book": "Los miserables",
+    "year": 1862
+  },
+  {
+    "id": 4,
+    "quote": "It is not down on any map; true places never are.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Herman Melville",
+    "book": "Moby-Dick",
+    "year": 1851
+  },
+  {
+    "id": 5,
+    "quote": "El hombre yerra mientras aspira.",
+    "lang": "es",
+    "original_lang": "de",
+    "author": "Johann Wolfgang von Goethe",
+    "book": "Fausto",
+    "year": 1808
+  },
+  {
+    "id": 6,
+    "quote": "Canta, oh diosa, la cólera del pélida Aquiles.",
+    "lang": "es",
+    "original_lang": "grc",
+    "author": "Homero",
+    "book": "La Ilíada",
+    "year": -750
+  },
+  {
+    "id": 7,
+    "quote": "La libertad, Sancho, es uno de los más preciosos dones que a los hombres dieron los cielos; con ella no pueden igualarse los tesoros que encierra la tierra ni el mar encubre.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Miguel de Cervantes",
+    "book": "Don Quijote de la Mancha",
+    "year": 1615
+  },
+  {
+    "id": 8,
+    "quote": "I know not all that may be coming, but be it what it will, I'll go to it laughing.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Herman Melville",
+    "book": "Moby-Dick",
+    "year": 1851
+  },
+  {
+    "id": 9,
+    "quote": "Todas las familias felices se parecen unas a otras, pero cada familia infeliz lo es a su manera.",
+    "lang": "es",
+    "original_lang": "ru",
+    "author": "Lev Tolstói",
+    "book": "Ana Karénina",
+    "year": 1877
+  },
+  {
+    "id": 10,
+    "quote": "I would prefer not to.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Herman Melville",
+    "book": "Bartleby, the Scrivener",
+    "year": 1853
+  },
+  {
+    "id": 11,
+    "quote": "En primavera es el amanecer lo más hermoso.",
+    "lang": "es",
+    "original_lang": "ja",
+    "author": "Sei Shōnagon",
+    "book": "El libro de la almohada",
+    "year": 1002
+  },
+  {
+    "id": 12,
+    "quote": "El que lee mucho y anda mucho, ve mucho y sabe mucho.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Miguel de Cervantes",
+    "book": "Don Quijote de la Mancha",
+    "year": 1615
+  },
+  {
+    "id": 13,
+    "quote": "It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Jane Austen",
+    "book": "Pride and Prejudice",
+    "year": 1813
+  },
+  {
+    "id": 14,
+    "quote": "Se resiste a la invasión de los ejércitos; no se resiste a la invasión de las ideas.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Victor Hugo",
+    "book": "Historia de un crimen",
+    "year": 1877
+  },
+  {
+    "id": 15,
+    "quote": "There is a stubbornness about me that never can bear to be frightened at the will of others. My courage always rises at every attempt to intimidate me.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Jane Austen",
+    "book": "Pride and Prejudice",
+    "year": 1813
+  },
+  {
+    "id": 16,
+    "quote": "Cada uno es artífice de su ventura.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Miguel de Cervantes",
+    "book": "Don Quijote de la Mancha",
+    "year": 1615
+  },
+  {
+    "id": 17,
+    "quote": "Gris, querido amigo, es toda teoría, y verde el árbol de oro de la vida.",
+    "lang": "es",
+    "original_lang": "de",
+    "author": "Johann Wolfgang von Goethe",
+    "book": "Fausto",
+    "year": 1808
+  },
+  {
+    "id": 18,
+    "quote": "I declare after all there is no enjoyment like reading!",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Jane Austen",
+    "book": "Pride and Prejudice",
+    "year": 1813
+  },
+  {
+    "id": 19,
+    "quote": "Cuéntame, Musa, la historia del hombre de muchos senderos, que anduvo errante muy mucho después de que Troya sagrada asolara.",
+    "lang": "es",
+    "original_lang": "grc",
+    "author": "Homero",
+    "book": "La Odisea",
+    "year": -720
+  },
+  {
+    "id": 20,
+    "quote": "Sábete, Sancho, que no es un hombre más que otro si no hace más que otro.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Miguel de Cervantes",
+    "book": "Don Quijote de la Mancha",
+    "year": 1605
+  },
+  {
+    "id": 21,
+    "quote": "The person, be it gentleman or lady, who has not pleasure in a good novel, must be intolerably stupid.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Jane Austen",
+    "book": "Northanger Abbey",
+    "year": 1817
+  },
+  {
+    "id": 22,
+    "quote": "Respeto se inventó para llenar el lugar vacío donde debería estar el amor.",
+    "lang": "es",
+    "original_lang": "ru",
+    "author": "Lev Tolstói",
+    "book": "Ana Karénina",
+    "year": 1877
+  },
+  {
+    "id": 23,
+    "quote": "Los meses y los días son viajeros de la eternidad, y los años que van y vienen son también viajeros.",
+    "lang": "es",
+    "original_lang": "ja",
+    "author": "Matsuo Bashō",
+    "book": "Sendas de Oku",
+    "year": 1702
+  },
+  {
+    "id": 24,
+    "quote": "You pierce my soul. I am half agony, half hope.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Jane Austen",
+    "book": "Persuasion",
+    "year": 1817
+  },
+  {
+    "id": 25,
+    "quote": "La pluma es lengua del alma: cuales fueren los conceptos que en ella se engendraron, tales serán sus escritos.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Miguel de Cervantes",
+    "book": "Don Quijote de la Mancha",
+    "year": 1615
+  },
+  {
+    "id": 26,
+    "quote": "If I loved you less, I might be able to talk about it more.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Jane Austen",
+    "book": "Emma",
+    "year": 1815
+  },
+  {
+    "id": 27,
+    "quote": "La música expresa aquello que no puede decirse y sobre lo que es imposible guardar silencio.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Victor Hugo",
+    "book": "William Shakespeare",
+    "year": 1864
+  },
+  {
+    "id": 28,
+    "quote": "No hay libro tan malo que no tenga algo bueno.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Miguel de Cervantes",
+    "book": "Don Quijote de la Mancha",
+    "year": 1615
+  },
+  {
+    "id": 29,
+    "quote": "I wish, as well as every body else, to be perfectly happy; but, like every body else, it must be in my own way.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Jane Austen",
+    "book": "Sense and Sensibility",
+    "year": 1811
+  },
+  {
+    "id": 30,
+    "quote": "Al principio era la acción.",
+    "lang": "es",
+    "original_lang": "de",
+    "author": "Johann Wolfgang von Goethe",
+    "book": "Fausto",
+    "year": 1808
+  },
+  {
+    "id": 31,
+    "quote": "Como la generación de las hojas, así la de los hombres: unas hojas las tira el viento a tierra y otras las hace brotar la selva frondosa al llegar la primavera.",
+    "lang": "es",
+    "original_lang": "grc",
+    "author": "Homero",
+    "book": "La Ilíada",
+    "year": -750
+  },
+  {
+    "id": 32,
+    "quote": "Beware; for I am fearless, and therefore powerful.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Mary Shelley",
+    "book": "Frankenstein",
+    "year": 1818
+  },
+  {
+    "id": 33,
+    "quote": "La ingratitud es hija de la soberbia.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Miguel de Cervantes",
+    "book": "Don Quijote de la Mancha",
+    "year": 1615
+  },
+  {
+    "id": 34,
+    "quote": "Nothing is so painful to the human mind as a great and sudden change.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Mary Shelley",
+    "book": "Frankenstein",
+    "year": 1818
+  },
+  {
+    "id": 35,
+    "quote": "Si buscas la perfección, nunca estarás satisfecho.",
+    "lang": "es",
+    "original_lang": "ru",
+    "author": "Lev Tolstói",
+    "book": "Ana Karénina",
+    "year": 1877
+  },
+  {
+    "id": 36,
+    "quote": "Soy un gato. Aunque todavía no tengo nombre.",
+    "lang": "es",
+    "original_lang": "ja",
+    "author": "Natsume Sōseki",
+    "book": "Soy un gato",
+    "year": 1905
+  },
+  {
+    "id": 37,
+    "quote": "I am malicious because I am miserable.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Mary Shelley",
+    "book": "Frankenstein",
+    "year": 1818
+  },
+  {
+    "id": 38,
+    "quote": "¿Qué es la vida? Un frenesí. ¿Qué es la vida? Una ilusión, una sombra, una ficción, y el mayor bien es pequeño; que toda la vida es sueño, y los sueños, sueños son.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Pedro Calderón de la Barca",
+    "book": "La vida es sueño",
+    "year": 1635
+  },
+  {
+    "id": 39,
+    "quote": "La melancolía es la dicha de estar triste.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Victor Hugo",
+    "book": "Los trabajadores del mar",
+    "year": 1866
+  },
+  {
+    "id": 40,
+    "quote": "I am no bird; and no net ensnares me: I am a free human being with an independent will.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Charlotte Brontë",
+    "book": "Jane Eyre",
+    "year": 1847
+  },
+  {
+    "id": 41,
+    "quote": "Mas, sea verdad o sueño, obrar bien es lo que importa.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Pedro Calderón de la Barca",
+    "book": "La vida es sueño",
+    "year": 1635
+  },
+  {
+    "id": 42,
+    "quote": "Reader, I married him.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Charlotte Brontë",
+    "book": "Jane Eyre",
+    "year": 1847
+  },
+  {
+    "id": 43,
+    "quote": "Donde hay mucha luz, la sombra es más profunda.",
+    "lang": "es",
+    "original_lang": "de",
+    "author": "Johann Wolfgang von Goethe",
+    "book": "Götz von Berlichingen",
+    "year": 1773
+  },
+  {
+    "id": 44,
+    "quote": "Muchas cosas asombrosas existen, y con todo, nada más asombroso que el hombre.",
+    "lang": "es",
+    "original_lang": "grc",
+    "author": "Sófocles",
+    "book": "Antígona",
+    "year": -441
+  },
+  {
+    "id": 45,
+    "quote": "I would always rather be happy than dignified.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Charlotte Brontë",
+    "book": "Jane Eyre",
+    "year": 1847
+  },
+  {
+    "id": 46,
+    "quote": "Al rey la hacienda y la vida se ha de dar; pero el honor es patrimonio del alma, y el alma sólo es de Dios.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Pedro Calderón de la Barca",
+    "book": "El alcalde de Zalamea",
+    "year": 1651
+  },
+  {
+    "id": 47,
+    "quote": "Toda la sabiduría humana se resume en dos palabras: ¡confiar y esperar!",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Alexandre Dumas",
+    "book": "El conde de Montecristo",
+    "year": 1844
+  },
+  {
+    "id": 48,
+    "quote": "Whatever our souls are made of, his and mine are the same.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Emily Brontë",
+    "book": "Wuthering Heights",
+    "year": 1847
+  },
+  {
+    "id": 49,
+    "quote": "Los dos guerreros más poderosos son la paciencia y el tiempo.",
+    "lang": "es",
+    "original_lang": "ru",
+    "author": "Lev Tolstói",
+    "book": "Guerra y paz",
+    "year": 1869
+  },
+  {
+    "id": 50,
+    "quote": "Poderoso caballero es don Dinero.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Francisco de Quevedo",
+    "book": "El Parnaso español",
+    "year": 1648
+  },
+  {
+    "id": 51,
+    "quote": "He's more myself than I am.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Emily Brontë",
+    "book": "Wuthering Heights",
+    "year": 1847
+  },
+  {
+    "id": 52,
+    "quote": "Si dejas que la razón gobierne, te vuelves áspero; si remas al compás de las emociones, te arrastran; si impones tus deseos, te sientes encerrado. En cualquier caso, este mundo humano es difícil de habitar.",
+    "lang": "es",
+    "original_lang": "ja",
+    "author": "Natsume Sōseki",
+    "book": "Almohada de hierba",
+    "year": 1906
+  },
+  {
+    "id": 53,
+    "quote": "Terror made me cruel.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Emily Brontë",
+    "book": "Wuthering Heights",
+    "year": 1847
+  },
+  {
+    "id": 54,
+    "quote": "El que no conoce lenguas extranjeras nada sabe de la suya propia.",
+    "lang": "es",
+    "original_lang": "de",
+    "author": "Johann Wolfgang von Goethe",
+    "book": "Máximas y reflexiones",
+    "year": 1833
+  },
+  {
+    "id": 55,
+    "quote": "Polvo serán, mas polvo enamorado.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Francisco de Quevedo",
+    "book": "El Parnaso español",
+    "year": 1648
+  },
+  {
+    "id": 56,
+    "quote": "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Charles Dickens",
+    "book": "A Tale of Two Cities",
+    "year": 1859
+  },
+  {
+    "id": 57,
+    "quote": "No nací para compartir el odio, sino el amor.",
+    "lang": "es",
+    "original_lang": "grc",
+    "author": "Sófocles",
+    "book": "Antígona",
+    "year": -441
+  },
+  {
+    "id": 58,
+    "quote": "Érase un hombre a una nariz pegado.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Francisco de Quevedo",
+    "book": "El Parnaso español",
+    "year": 1648
+  },
+  {
+    "id": 59,
+    "quote": "It is a far, far better thing that I do, than I have ever done; it is a far, far better rest that I go to than I have ever known.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Charles Dickens",
+    "book": "A Tale of Two Cities",
+    "year": 1859
+  },
+  {
+    "id": 60,
+    "quote": "Uno para todos, todos para uno.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Alexandre Dumas",
+    "book": "Los tres mosqueteros",
+    "year": 1844
+  },
+  {
+    "id": 61,
+    "quote": "I loved her against reason, against promise, against peace, against hope, against happiness, against all discouragement that could be.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Charles Dickens",
+    "book": "Great Expectations",
+    "year": 1861
+  },
+  {
+    "id": 62,
+    "quote": "Retirado en la paz de estos desiertos, con pocos, pero doctos libros juntos, vivo en conversación con los difuntos y escucho con mis ojos a los muertos.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Francisco de Quevedo",
+    "book": "El Parnaso español",
+    "year": 1648
+  },
+  {
+    "id": 63,
+    "quote": "Podemos saber solamente que no sabemos nada. Y este es el grado más alto de la sabiduría humana.",
+    "lang": "es",
+    "original_lang": "ru",
+    "author": "Lev Tolstói",
+    "book": "Guerra y paz",
+    "year": 1869
+  },
+  {
+    "id": 64,
+    "quote": "Whether I shall turn out to be the hero of my own life, or whether that station will be held by anybody else, these pages must show.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Charles Dickens",
+    "book": "David Copperfield",
+    "year": 1850
+  },
+  {
+    "id": 65,
+    "quote": "La soledad es el precio que tenemos que pagar por haber nacido en esta época moderna, llena de libertad, independencia y egoísmo.",
+    "lang": "es",
+    "original_lang": "ja",
+    "author": "Natsume Sōseki",
+    "book": "Kokoro",
+    "year": 1914
+  },
+  {
+    "id": 66,
+    "quote": "Contra la estupidez, hasta los propios dioses luchan en vano.",
+    "lang": "es",
+    "original_lang": "de",
+    "author": "Friedrich Schiller",
+    "book": "La doncella de Orleans",
+    "year": 1801
+  },
+  {
+    "id": 67,
+    "quote": "No one is useless in this world who lightens the burdens of another.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Charles Dickens",
+    "book": "Our Mutual Friend",
+    "year": 1865
+  },
+  {
+    "id": 68,
+    "quote": "Lo bueno, si breve, dos veces bueno; y aun lo malo, si poco, no tan malo.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Baltasar Gracián",
+    "book": "Oráculo manual y arte de prudencia",
+    "year": 1647
+  },
+  {
+    "id": 69,
+    "quote": "Una vida sin examen no merece ser vivida por el hombre.",
+    "lang": "es",
+    "original_lang": "grc",
+    "author": "Platón",
+    "book": "Apología de Sócrates",
+    "year": -399
+  },
+  {
+    "id": 70,
+    "quote": "There is nothing in the world so irresistibly contagious as laughter and good-humour.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Charles Dickens",
+    "book": "A Christmas Carol",
+    "year": 1843
+  },
+  {
+    "id": 71,
+    "quote": "No hay dicha ni desgracia en este mundo, sino la comparación de un estado con otro, nada más.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Alexandre Dumas",
+    "book": "El conde de Montecristo",
+    "year": 1844
+  },
+  {
+    "id": 72,
+    "quote": "Más se requiere hoy para un sabio que antiguamente para siete.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Baltasar Gracián",
+    "book": "Oráculo manual y arte de prudencia",
+    "year": 1647
+  },
+  {
+    "id": 73,
+    "quote": "We are such stuff as dreams are made on, and our little life is rounded with a sleep.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "William Shakespeare",
+    "book": "The Tempest",
+    "year": 1611
+  },
+  {
+    "id": 74,
+    "quote": "All the world's a stage, and all the men and women merely players.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "William Shakespeare",
+    "book": "As You Like It",
+    "year": 1599
+  },
+  {
+    "id": 75,
+    "quote": "Nunca se ha de acabar de conocer, ni por mucho que uno sepa ha de pensar que sabe todo.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Baltasar Gracián",
+    "book": "Oráculo manual y arte de prudencia",
+    "year": 1647
+  },
+  {
+    "id": 76,
+    "quote": "El hombre solo juega cuando es hombre en el pleno sentido de la palabra, y solo es enteramente hombre cuando juega.",
+    "lang": "es",
+    "original_lang": "de",
+    "author": "Friedrich Schiller",
+    "book": "Cartas sobre la educación estética del hombre",
+    "year": 1795
+  },
+  {
+    "id": 77,
+    "quote": "El comienzo es la parte más importante de toda obra.",
+    "lang": "es",
+    "original_lang": "grc",
+    "author": "Platón",
+    "book": "La República",
+    "year": -375
+  },
+  {
+    "id": 78,
+    "quote": "There are more things in heaven and earth, Horatio, than are dreamt of in your philosophy.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "William Shakespeare",
+    "book": "Hamlet",
+    "year": 1603
+  },
+  {
+    "id": 79,
+    "quote": "Nada es tan necesario para un joven como la compañía de mujeres inteligentes.",
+    "lang": "es",
+    "original_lang": "ru",
+    "author": "Lev Tolstói",
+    "book": "Guerra y paz",
+    "year": 1869
+  },
+  {
+    "id": 80,
+    "quote": "This above all: to thine own self be true, and it must follow, as the night the day, thou canst not then be false to any man.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "William Shakespeare",
+    "book": "Hamlet",
+    "year": 1603
+  },
+  {
+    "id": 81,
+    "quote": "Nuestras vidas son los ríos que van a dar en la mar, que es el morir.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Jorge Manrique",
+    "book": "Coplas por la muerte de su padre",
+    "year": 1494
+  },
+  {
+    "id": 82,
+    "quote": "Todo está muy bien, pero debemos cultivar nuestro jardín.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Voltaire",
+    "book": "Cándido",
+    "year": 1759
+  },
+  {
+    "id": 83,
+    "quote": "Si el hombre nunca se desvaneciera como el rocío de Adashino ni se disipara como el humo del monte Toribe, sino que permaneciera para siempre en el mundo, ¡cuán poco conmovedoras serían las cosas!",
+    "lang": "es",
+    "original_lang": "ja",
+    "author": "Yoshida Kenkō",
+    "book": "Ensayos en ociosidad",
+    "year": 1332
+  },
+  {
+    "id": 84,
+    "quote": "Brevity is the soul of wit.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "William Shakespeare",
+    "book": "Hamlet",
+    "year": 1603
+  },
+  {
+    "id": 85,
+    "quote": "Cualquiera tiempo pasado fue mejor.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Jorge Manrique",
+    "book": "Coplas por la muerte de su padre",
+    "year": 1494
+  },
+  {
+    "id": 86,
+    "quote": "The fault, dear Brutus, is not in our stars, but in ourselves, that we are underlings.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "William Shakespeare",
+    "book": "Julius Caesar",
+    "year": 1599
+  },
+  {
+    "id": 87,
+    "quote": "Quien con monstruos lucha cuide de no convertirse a su vez en monstruo. Cuando miras largo tiempo a un abismo, el abismo también mira dentro de ti.",
+    "lang": "es",
+    "original_lang": "de",
+    "author": "Friedrich Nietzsche",
+    "book": "Más allá del bien y del mal",
+    "year": 1886
+  },
+  {
+    "id": 88,
+    "quote": "Cowards die many times before their deaths; the valiant never taste of death but once.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "William Shakespeare",
+    "book": "Julius Caesar",
+    "year": 1599
+  },
+  {
+    "id": 89,
+    "quote": "Desmayarse, atreverse, estar furioso, áspero, tierno, liberal, esquivo: esto es amor, quien lo probó lo sabe.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Lope de Vega",
+    "book": "Rimas",
+    "year": 1602
+  },
+  {
+    "id": 90,
+    "quote": "Todos los hombres desean por naturaleza saber.",
+    "lang": "es",
+    "original_lang": "grc",
+    "author": "Aristóteles",
+    "book": "Metafísica",
+    "year": -340
+  },
+  {
+    "id": 91,
+    "quote": "Some are born great, some achieve greatness, and some have greatness thrust upon 'em.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "William Shakespeare",
+    "book": "Twelfth Night",
+    "year": 1602
+  },
+  {
+    "id": 92,
+    "quote": "Lo mejor es enemigo de lo bueno.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Voltaire",
+    "book": "Diccionario filosófico",
+    "year": 1764
+  },
+  {
+    "id": 93,
+    "quote": "¿Quién mató al Comendador? Fuenteovejuna, Señor. ¿Y quién es Fuenteovejuna? Todos a una.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Lope de Vega",
+    "book": "Fuenteovejuna",
+    "year": 1619
+  },
+  {
+    "id": 94,
+    "quote": "If music be the food of love, play on.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "William Shakespeare",
+    "book": "Twelfth Night",
+    "year": 1602
+  },
+  {
+    "id": 95,
+    "quote": "La historia entera de la vida de Iván Ilich había sido la más sencilla, la más ordinaria y, por lo tanto, la más terrible.",
+    "lang": "es",
+    "original_lang": "ru",
+    "author": "Lev Tolstói",
+    "book": "La muerte de Iván Ilich",
+    "year": 1886
+  },
+  {
+    "id": 96,
+    "quote": "Al gusano que primero royó las frías carnes de mi cadáver dedico como póstumo recuerdo estas memorias.",
+    "lang": "es",
+    "original_lang": "pt",
+    "author": "Machado de Assis",
+    "book": "Memorias póstumas de Brás Cubas",
+    "year": 1881
+  },
+  {
+    "id": 97,
+    "quote": "Life's but a walking shadow, a poor player that struts and frets his hour upon the stage and then is heard no more.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "William Shakespeare",
+    "book": "Macbeth",
+    "year": 1606
+  },
+  {
+    "id": 98,
+    "quote": "Ándeme yo caliente y ríase la gente.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Luis de Góngora",
+    "book": "Obras en verso del Homero español",
+    "year": 1627
+  },
+  {
+    "id": 99,
+    "quote": "What's in a name? That which we call a rose by any other word would smell as sweet.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "William Shakespeare",
+    "book": "Romeo and Juliet",
+    "year": 1597
+  },
+  {
+    "id": 100,
+    "quote": "Sin la música, la vida sería un error.",
+    "lang": "es",
+    "original_lang": "de",
+    "author": "Friedrich Nietzsche",
+    "book": "El crepúsculo de los ídolos",
+    "year": 1889
+  },
+  {
+    "id": 101,
+    "quote": "Una golondrina no hace verano, ni un solo día; y así tampoco hace venturoso y feliz un solo día ni un poco tiempo.",
+    "lang": "es",
+    "original_lang": "grc",
+    "author": "Aristóteles",
+    "book": "Ética a Nicómaco",
+    "year": -340
+  },
+  {
+    "id": 102,
+    "quote": "The course of true love never did run smooth.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "William Shakespeare",
+    "book": "A Midsummer Night's Dream",
+    "year": 1600
+  },
+  {
+    "id": 103,
+    "quote": "¡Qué descansada vida la del que huye del mundanal ruido, y sigue la escondida senda, por donde han ido los pocos sabios que en el mundo han sido!",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Fray Luis de León",
+    "book": "Obras propias y traducciones",
+    "year": 1631
+  },
+  {
+    "id": 104,
+    "quote": "El sentido común no es tan común.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Voltaire",
+    "book": "Diccionario filosófico",
+    "year": 1764
+  },
+  {
+    "id": 105,
+    "quote": "Lord, what fools these mortals be!",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "William Shakespeare",
+    "book": "A Midsummer Night's Dream",
+    "year": 1600
+  },
+  {
+    "id": 106,
+    "quote": "Nada te turbe, nada te espante, todo se pasa.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Santa Teresa de Jesús",
+    "book": "Obras de la Santa Madre Teresa de Jesús",
+    "year": 1588
+  },
+  {
+    "id": 107,
+    "quote": "Nothing will come of nothing.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "William Shakespeare",
+    "book": "King Lear",
+    "year": 1606
+  },
+  {
+    "id": 108,
+    "quote": "El dolor y el sufrimiento son siempre inevitables para una gran inteligencia y un corazón profundo.",
+    "lang": "es",
+    "original_lang": "ru",
+    "author": "Fiódor Dostoyevski",
+    "book": "Crimen y castigo",
+    "year": 1866
+  },
+  {
+    "id": 109,
+    "quote": "No tuve hijos, no transmití a ninguna criatura el legado de nuestra miseria.",
+    "lang": "es",
+    "original_lang": "pt",
+    "author": "Machado de Assis",
+    "book": "Memorias póstumas de Brás Cubas",
+    "year": 1881
+  },
+  {
+    "id": 110,
+    "quote": "Our doubts are traitors, and make us lose the good we oft might win, by fearing to attempt.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "William Shakespeare",
+    "book": "Measure for Measure",
+    "year": 1604
+  },
+  {
+    "id": 111,
+    "quote": "Vivo sin vivir en mí, y tan alta vida espero, que muero porque no muero.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Santa Teresa de Jesús",
+    "book": "Obras de la Santa Madre Teresa de Jesús",
+    "year": 1588
+  },
+  {
+    "id": 112,
+    "quote": "El hombre ha nacido libre y por todas partes se encuentra encadenado.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Jean-Jacques Rousseau",
+    "book": "El contrato social",
+    "year": 1762
+  },
+  {
+    "id": 113,
+    "quote": "The mind is its own place, and in itself can make a heav'n of hell, a hell of heav'n.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "John Milton",
+    "book": "Paradise Lost",
+    "year": 1667
+  },
+  {
+    "id": 114,
+    "quote": "Lo que no me mata me hace más fuerte.",
+    "lang": "es",
+    "original_lang": "de",
+    "author": "Friedrich Nietzsche",
+    "book": "El crepúsculo de los ídolos",
+    "year": 1889
+  },
+  {
+    "id": 115,
+    "quote": "El hombre es por naturaleza un animal político.",
+    "lang": "es",
+    "original_lang": "grc",
+    "author": "Aristóteles",
+    "book": "Política",
+    "year": -340
+  },
+  {
+    "id": 116,
+    "quote": "En la tarde te examinarán en el amor.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "San Juan de la Cruz",
+    "book": "Dichos de luz y amor",
+    "year": 1618
+  },
+  {
+    "id": 117,
+    "quote": "To see a World in a Grain of Sand, and a Heaven in a Wild Flower, hold Infinity in the palm of your hand, and Eternity in an hour.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "William Blake",
+    "book": "Auguries of Innocence",
+    "year": 1803
+  },
+  {
+    "id": 118,
+    "quote": "The road of excess leads to the palace of wisdom.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "William Blake",
+    "book": "The Marriage of Heaven and Hell",
+    "year": 1790
+  },
+  {
+    "id": 119,
+    "quote": "Cuán largo me lo fiáis.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Tirso de Molina",
+    "book": "El burlador de Sevilla y convidado de piedra",
+    "year": 1630
+  },
+  {
+    "id": 120,
+    "quote": "A thing of beauty is a joy for ever.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "John Keats",
+    "book": "Endymion",
+    "year": 1818
+  },
+  {
+    "id": 121,
+    "quote": "Dar un nuevo paso, pronunciar una nueva palabra, es lo que más teme la gente.",
+    "lang": "es",
+    "original_lang": "ru",
+    "author": "Fiódor Dostoyevski",
+    "book": "Crimen y castigo",
+    "year": 1866
+  },
+  {
+    "id": 122,
+    "quote": "No estoy hecho como ninguno de cuantos he visto; me atrevo a creer que no estoy hecho como ninguno de los que existen.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Jean-Jacques Rousseau",
+    "book": "Las confesiones",
+    "year": 1782
+  },
+  {
+    "id": 123,
+    "quote": "El tiempo es un ratón invisible que roe todas las cosas.",
+    "lang": "es",
+    "original_lang": "pt",
+    "author": "Machado de Assis",
+    "book": "Dom Casmurro",
+    "year": 1899
+  },
+  {
+    "id": 124,
+    "quote": "Beauty is truth, truth beauty,—that is all ye know on earth, and all ye need to know.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "John Keats",
+    "book": "Ode on a Grecian Urn",
+    "year": 1820
+  },
+  {
+    "id": 125,
+    "quote": "Todas las cosas ser criadas a manera de contienda o batalla.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Fernando de Rojas",
+    "book": "La Celestina",
+    "year": 1499
+  },
+  {
+    "id": 126,
+    "quote": "Hay que llevar todavía un caos dentro de sí para poder dar a luz una estrella danzarina.",
+    "lang": "es",
+    "original_lang": "de",
+    "author": "Friedrich Nietzsche",
+    "book": "Así habló Zaratustra",
+    "year": 1883
+  },
+  {
+    "id": 127,
+    "quote": "Poets are the unacknowledged legislators of the world.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Percy Bysshe Shelley",
+    "book": "A Defence of Poetry",
+    "year": 1840
+  },
+  {
+    "id": 128,
+    "quote": "El secreto de la felicidad es la libertad, y el secreto de la libertad es el coraje.",
+    "lang": "es",
+    "original_lang": "grc",
+    "author": "Tucídides",
+    "book": "Historia de la guerra del Peloponeso",
+    "year": -400
+  },
+  {
+    "id": 129,
+    "quote": "Hombres necios que acusáis a la mujer sin razón, sin ver que sois la ocasión de lo mismo que culpáis.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Sor Juana Inés de la Cruz",
+    "book": "Inundación castálida",
+    "year": 1689
+  },
+  {
+    "id": 130,
+    "quote": "I do not wish women to have power over men; but over themselves.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Mary Wollstonecraft",
+    "book": "A Vindication of the Rights of Woman",
+    "year": 1792
+  },
+  {
+    "id": 131,
+    "quote": "No man is an island, entire of itself; every man is a piece of the continent, a part of the main.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "John Donne",
+    "book": "Devotions upon Emergent Occasions",
+    "year": 1624
+  },
+  {
+    "id": 132,
+    "quote": "No estudio para escribir, ni menos para enseñar, sino sólo por ver si con estudiar ignoro menos.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Sor Juana Inés de la Cruz",
+    "book": "Respuesta a Sor Filotea de la Cruz",
+    "year": 1700
+  },
+  {
+    "id": 133,
+    "quote": "El corazón tiene razones que la razón desconoce.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Blaise Pascal",
+    "book": "Pensamientos",
+    "year": 1670
+  },
+  {
+    "id": 134,
+    "quote": "Reading maketh a full man; conference a ready man; and writing an exact man.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Francis Bacon",
+    "book": "Essays",
+    "year": 1597
+  },
+  {
+    "id": 135,
+    "quote": "La belleza salvará al mundo.",
+    "lang": "es",
+    "original_lang": "ru",
+    "author": "Fiódor Dostoyevski",
+    "book": "El idiota",
+    "year": 1869
+  },
+  {
+    "id": 136,
+    "quote": "Pues sepa Vuestra Merced, ante todas cosas, que a mí llaman Lázaro de Tormes.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Anónimo",
+    "book": "La vida de Lazarillo de Tormes",
+    "year": 1554
+  },
+  {
+    "id": 137,
+    "quote": "Some books are to be tasted, others to be swallowed, and some few to be chewed and digested.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Francis Bacon",
+    "book": "Essays",
+    "year": 1597
+  },
+  {
+    "id": 138,
+    "quote": "Quien tiene un porqué para vivir puede soportar casi cualquier cómo.",
+    "lang": "es",
+    "original_lang": "de",
+    "author": "Friedrich Nietzsche",
+    "book": "El crepúsculo de los ídolos",
+    "year": 1889
+  },
+  {
+    "id": 139,
+    "quote": "Los fuertes hacen lo que pueden y los débiles sufren lo que deben.",
+    "lang": "es",
+    "original_lang": "grc",
+    "author": "Tucídides",
+    "book": "Historia de la guerra del Peloponeso",
+    "year": -400
+  },
+  {
+    "id": 140,
+    "quote": "Who, being loved, is poor?",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Oscar Wilde",
+    "book": "A Woman of No Importance",
+    "year": 1893
+  },
+  {
+    "id": 141,
+    "quote": "Cambia el tiempo, cambian las voluntades, cambia el ser, cambia la confianza; todo el mundo está compuesto de mudanza, tomando siempre nuevas cualidades.",
+    "lang": "es",
+    "original_lang": "pt",
+    "author": "Luís de Camões",
+    "book": "Rimas",
+    "year": 1595
+  },
+  {
+    "id": 142,
+    "quote": "¿Qué es poesía?, dices mientras clavas en mi pupila tu pupila azul. ¿Qué es poesía? ¿Y tú me lo preguntas? Poesía... eres tú.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Gustavo Adolfo Bécquer",
+    "book": "Rimas",
+    "year": 1871
+  },
+  {
+    "id": 143,
+    "quote": "We are all in the gutter, but some of us are looking at the stars.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Oscar Wilde",
+    "book": "Lady Windermere's Fan",
+    "year": 1892
+  },
+  {
+    "id": 144,
+    "quote": "El hombre no es más que una caña, la más débil de la naturaleza; pero es una caña pensante.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Blaise Pascal",
+    "book": "Pensamientos",
+    "year": 1670
+  },
+  {
+    "id": 145,
+    "quote": "Experience is the name every one gives to their mistakes.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Oscar Wilde",
+    "book": "Lady Windermere's Fan",
+    "year": 1892
+  },
+  {
+    "id": 146,
+    "quote": "Volverán las oscuras golondrinas en tu balcón sus nidos a colgar.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Gustavo Adolfo Bécquer",
+    "book": "Rimas",
+    "year": 1871
+  },
+  {
+    "id": 147,
+    "quote": "The truth is rarely pure and never simple.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Oscar Wilde",
+    "book": "The Importance of Being Earnest",
+    "year": 1895
+  },
+  {
+    "id": 148,
+    "quote": "No es la falta de amor, sino la falta de amistad, lo que hace infelices los matrimonios.",
+    "lang": "es",
+    "original_lang": "de",
+    "author": "Friedrich Nietzsche",
+    "book": "Humano, demasiado humano",
+    "year": 1878
+  },
+  {
+    "id": 149,
+    "quote": "Podrá no haber poetas; pero siempre habrá poesía.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Gustavo Adolfo Bécquer",
+    "book": "Rimas",
+    "year": 1871
+  },
+  {
+    "id": 150,
+    "quote": "No son las cosas las que perturban a los hombres, sino los juicios acerca de las cosas.",
+    "lang": "es",
+    "original_lang": "grc",
+    "author": "Epicteto",
+    "book": "Enquiridión",
+    "year": 125
+  },
+  {
+    "id": 151,
+    "quote": "To define is to limit.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Oscar Wilde",
+    "book": "The Picture of Dorian Gray",
+    "year": 1890
+  },
+  {
+    "id": 152,
+    "quote": "La compasión es la principal y quizás la única ley de existencia de toda la humanidad.",
+    "lang": "es",
+    "original_lang": "ru",
+    "author": "Fiódor Dostoyevski",
+    "book": "El idiota",
+    "year": 1869
+  },
+  {
+    "id": 153,
+    "quote": "Sobre la desnudez fuerte de la verdad, el manto diáfano de la fantasía.",
+    "lang": "es",
+    "original_lang": "pt",
+    "author": "Eça de Queirós",
+    "book": "La reliquia",
+    "year": 1887
+  },
+  {
+    "id": 154,
+    "quote": "The books that the world calls immoral are books that show the world its own shame.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Oscar Wilde",
+    "book": "The Picture of Dorian Gray",
+    "year": 1890
+  },
+  {
+    "id": 155,
+    "quote": "Los suspiros son aire y van al aire. Las lágrimas son agua y van al mar.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Gustavo Adolfo Bécquer",
+    "book": "Rimas",
+    "year": 1871
+  },
+  {
+    "id": 156,
+    "quote": "Nowadays people know the price of everything and the value of nothing.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Oscar Wilde",
+    "book": "The Picture of Dorian Gray",
+    "year": 1890
+  },
+  {
+    "id": 157,
+    "quote": "El silencio eterno de estos espacios infinitos me aterra.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Blaise Pascal",
+    "book": "Pensamientos",
+    "year": 1670
+  },
+  {
+    "id": 158,
+    "quote": "Que es mi barco mi tesoro, que es mi dios la libertad, mi ley, la fuerza y el viento, mi única patria, la mar.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "José de Espronceda",
+    "book": "Poesías",
+    "year": 1840
+  },
+  {
+    "id": 159,
+    "quote": "Begin at the beginning, and go on till you come to the end: then stop.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Lewis Carroll",
+    "book": "Alice's Adventures in Wonderland",
+    "year": 1865
+  },
+  {
+    "id": 160,
+    "quote": "La vida oscila, como un péndulo, de un lado a otro, entre el dolor y el aburrimiento.",
+    "lang": "es",
+    "original_lang": "de",
+    "author": "Arthur Schopenhauer",
+    "book": "El mundo como voluntad y representación",
+    "year": 1818
+  },
+  {
+    "id": 161,
+    "quote": "No pretendas que las cosas sucedan como tú quieres; desea, más bien, que sucedan tal como suceden, y serás feliz.",
+    "lang": "es",
+    "original_lang": "grc",
+    "author": "Epicteto",
+    "book": "Enquiridión",
+    "year": 125
+  },
+  {
+    "id": 162,
+    "quote": "Curiouser and curiouser!",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Lewis Carroll",
+    "book": "Alice's Adventures in Wonderland",
+    "year": 1865
+  },
+  {
+    "id": 163,
+    "quote": "Vuelva usted mañana.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Mariano José de Larra",
+    "book": "Artículos de costumbres",
+    "year": 1833
+  },
+  {
+    "id": 164,
+    "quote": "Now, here, you see, it takes all the running you can do, to keep in the same place.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Lewis Carroll",
+    "book": "Through the Looking-Glass",
+    "year": 1871
+  },
+  {
+    "id": 165,
+    "quote": "Toda la desgracia de los hombres proviene de una sola cosa: no saber permanecer en reposo en una habitación.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Blaise Pascal",
+    "book": "Pensamientos",
+    "year": 1670
+  },
+  {
+    "id": 166,
+    "quote": "Sobre todo, no te mientas a ti mismo.",
+    "lang": "es",
+    "original_lang": "ru",
+    "author": "Fiódor Dostoyevski",
+    "book": "Los hermanos Karamázov",
+    "year": 1880
+  },
+  {
+    "id": 167,
+    "quote": "Why, sometimes I've believed as many as six impossible things before breakfast.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Lewis Carroll",
+    "book": "Through the Looking-Glass",
+    "year": 1871
+  },
+  {
+    "id": 168,
+    "quote": "Escribir en Madrid es llorar.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Mariano José de Larra",
+    "book": "Artículos literarios",
+    "year": 1836
+  },
+  {
+    "id": 169,
+    "quote": "Si conoces al enemigo y te conoces a ti mismo, no debes temer el resultado de cien batallas.",
+    "lang": "es",
+    "original_lang": "zh",
+    "author": "Sun Tzu",
+    "book": "El arte de la guerra",
+    "year": -500
+  },
+  {
+    "id": 170,
+    "quote": "Quoth the Raven, \"Nevermore.\"",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Edgar Allan Poe",
+    "book": "The Raven",
+    "year": 1845
+  },
+  {
+    "id": 171,
+    "quote": "¿No es verdad, ángel de amor, que en esta apartada orilla más pura la luna brilla y se respira mejor?",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "José Zorrilla",
+    "book": "Don Juan Tenorio",
+    "year": 1844
+  },
+  {
+    "id": 172,
+    "quote": "All that we see or seem is but a dream within a dream.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Edgar Allan Poe",
+    "book": "A Dream Within a Dream",
+    "year": 1849
+  },
+  {
+    "id": 173,
+    "quote": "La compasión por los animales está íntimamente ligada con la bondad de carácter.",
+    "lang": "es",
+    "original_lang": "de",
+    "author": "Arthur Schopenhauer",
+    "book": "Sobre el fundamento de la moral",
+    "year": 1840
+  },
+  {
+    "id": 174,
+    "quote": "Tal cual fueren tus pensamientos habituales, tal será el carácter de tu mente; pues el alma se tiñe del color de sus pensamientos.",
+    "lang": "es",
+    "original_lang": "grc",
+    "author": "Marco Aurelio",
+    "book": "Meditaciones",
+    "year": 180
+  },
+  {
+    "id": 175,
+    "quote": "Believe nothing you hear, and only one half that you see.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Edgar Allan Poe",
+    "book": "The System of Doctor Tarr and Professor Fether",
+    "year": 1845
+  },
+  {
+    "id": 176,
+    "quote": "La heroica ciudad dormía la siesta.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Leopoldo Alas «Clarín»",
+    "book": "La Regenta",
+    "year": 1884
+  },
+  {
+    "id": 177,
+    "quote": "¿Qué sé yo?",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Michel de Montaigne",
+    "book": "Ensayos",
+    "year": 1580
+  },
+  {
+    "id": 178,
+    "quote": "The mass of men lead lives of quiet desperation.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Henry David Thoreau",
+    "book": "Walden",
+    "year": 1854
+  },
+  {
+    "id": 179,
+    "quote": "Dos caras, como algunas personas, tiene la parroquia de San Sebastián.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Benito Pérez Galdós",
+    "book": "Misericordia",
+    "year": 1897
+  },
+  {
+    "id": 180,
+    "quote": "Rather than love, than money, than fame, give me truth.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Henry David Thoreau",
+    "book": "Walden",
+    "year": 1854
+  },
+  {
+    "id": 181,
+    "quote": "¿Qué es el infierno? Sostengo que es el sufrimiento de no poder ya amar.",
+    "lang": "es",
+    "original_lang": "ru",
+    "author": "Fiódor Dostoyevski",
+    "book": "Los hermanos Karamázov",
+    "year": 1880
+  },
+  {
+    "id": 182,
+    "quote": "La suprema excelencia consiste en quebrar la resistencia del enemigo sin luchar.",
+    "lang": "es",
+    "original_lang": "zh",
+    "author": "Sun Tzu",
+    "book": "El arte de la guerra",
+    "year": -500
+  },
+  {
+    "id": 183,
+    "quote": "If a man does not keep pace with his companions, perhaps it is because he hears a different drummer.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Henry David Thoreau",
+    "book": "Walden",
+    "year": 1854
+  },
+  {
+    "id": 184,
+    "quote": "La imaginación es la loca de la casa.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Benito Pérez Galdós",
+    "book": "La loca de la casa",
+    "year": 1892
+  },
+  {
+    "id": 185,
+    "quote": "Dos cosas llenan el ánimo de admiración y respeto siempre nuevos y crecientes: el cielo estrellado sobre mí y la ley moral dentro de mí.",
+    "lang": "es",
+    "original_lang": "de",
+    "author": "Immanuel Kant",
+    "book": "Crítica de la razón práctica",
+    "year": 1788
+  },
+  {
+    "id": 186,
+    "quote": "Our life is frittered away by detail. Simplify, simplify.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Henry David Thoreau",
+    "book": "Walden",
+    "year": 1854
+  },
+  {
+    "id": 187,
+    "quote": "En ningún lugar puede el hombre retirarse con más calma y tranquilidad que en su propia alma.",
+    "lang": "es",
+    "original_lang": "grc",
+    "author": "Marco Aurelio",
+    "book": "Meditaciones",
+    "year": 180
+  },
+  {
+    "id": 188,
+    "quote": "Filosofar es aprender a morir.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Michel de Montaigne",
+    "book": "Ensayos",
+    "year": 1580
+  },
+  {
+    "id": 189,
+    "quote": "A foolish consistency is the hobgoblin of little minds.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Ralph Waldo Emerson",
+    "book": "Self-Reliance",
+    "year": 1841
+  },
+  {
+    "id": 190,
+    "quote": "Juventud, divino tesoro, ¡ya te vas para no volver! Cuando quiero llorar, no lloro... y a veces lloro sin querer.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Rubén Darío",
+    "book": "Cantos de vida y esperanza",
+    "year": 1905
+  },
+  {
+    "id": 191,
+    "quote": "Trust thyself: every heart vibrates to that iron string.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Ralph Waldo Emerson",
+    "book": "Self-Reliance",
+    "year": 1841
+  },
+  {
+    "id": 192,
+    "quote": "Dichoso el árbol, que es apenas sensitivo, y más la piedra dura porque esa ya no siente.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Rubén Darío",
+    "book": "Cantos de vida y esperanza",
+    "year": 1905
+  },
+  {
+    "id": 193,
+    "quote": "El misterio de la existencia humana no consiste solo en vivir, sino en saber para qué se vive.",
+    "lang": "es",
+    "original_lang": "ru",
+    "author": "Fiódor Dostoyevski",
+    "book": "Los hermanos Karamázov",
+    "year": 1880
+  },
+  {
+    "id": 194,
+    "quote": "To be great is to be misunderstood.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Ralph Waldo Emerson",
+    "book": "Self-Reliance",
+    "year": 1841
+  },
+  {
+    "id": 195,
+    "quote": "Un viaje de mil millas comienza con un solo paso.",
+    "lang": "es",
+    "original_lang": "zh",
+    "author": "Lao Tse",
+    "book": "Tao Te Ching",
+    "year": -400
+  },
+  {
+    "id": 196,
+    "quote": "Ten el valor de servirte de tu propio entendimiento.",
+    "lang": "es",
+    "original_lang": "de",
+    "author": "Immanuel Kant",
+    "book": "Respuesta a la pregunta: ¿Qué es la Ilustración?",
+    "year": 1784
+  },
+  {
+    "id": 197,
+    "quote": "Nothing great was ever achieved without enthusiasm.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Ralph Waldo Emerson",
+    "book": "Circles",
+    "year": 1841
+  },
+  {
+    "id": 198,
+    "quote": "La princesa está triste... ¿qué tendrá la princesa?",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Rubén Darío",
+    "book": "Prosas profanas",
+    "year": 1896
+  },
+  {
+    "id": 199,
+    "quote": "La mejor venganza es no parecerse al que causó el daño.",
+    "lang": "es",
+    "original_lang": "grc",
+    "author": "Marco Aurelio",
+    "book": "Meditaciones",
+    "year": 180
+  },
+  {
+    "id": 200,
+    "quote": "The only way to have a friend is to be one.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Ralph Waldo Emerson",
+    "book": "Friendship",
+    "year": 1841
+  },
+  {
+    "id": 201,
+    "quote": "Más vale una cabeza bien hecha que una cabeza bien llena.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Michel de Montaigne",
+    "book": "Ensayos",
+    "year": 1580
+  },
+  {
+    "id": 202,
+    "quote": "Cultivo una rosa blanca, en junio como en enero, para el amigo sincero que me da su mano franca.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "José Martí",
+    "book": "Versos sencillos",
+    "year": 1891
+  },
+  {
+    "id": 203,
+    "quote": "Do I contradict myself? Very well then I contradict myself, (I am large, I contain multitudes.)",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Walt Whitman",
+    "book": "Leaves of Grass",
+    "year": 1855
+  },
+  {
+    "id": 204,
+    "quote": "I celebrate myself, and sing myself.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Walt Whitman",
+    "book": "Leaves of Grass",
+    "year": 1855
+  },
+  {
+    "id": 205,
+    "quote": "Yo soy un hombre sincero de donde crece la palma, y antes de morirme quiero echar mis versos del alma.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "José Martí",
+    "book": "Versos sencillos",
+    "year": 1891
+  },
+  {
+    "id": 206,
+    "quote": "La hipocresía es un homenaje que el vicio rinde a la virtud.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "François de La Rochefoucauld",
+    "book": "Máximas",
+    "year": 1665
+  },
+  {
+    "id": 207,
+    "quote": "I sound my barbaric yawp over the roofs of the world.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Walt Whitman",
+    "book": "Leaves of Grass",
+    "year": 1855
+  },
+  {
+    "id": 208,
+    "quote": "Cuando Gregorio Samsa se despertó una mañana después de un sueño intranquilo, se encontró sobre su cama convertido en un monstruoso insecto.",
+    "lang": "es",
+    "original_lang": "de",
+    "author": "Franz Kafka",
+    "book": "La metamorfosis",
+    "year": 1915
+  },
+  {
+    "id": 209,
+    "quote": "El obstáculo para la acción hace avanzar la acción. Lo que se interpone en el camino se convierte en el camino.",
+    "lang": "es",
+    "original_lang": "grc",
+    "author": "Marco Aurelio",
+    "book": "Meditaciones",
+    "year": 180
+  },
+  {
+    "id": 210,
+    "quote": "Trincheras de ideas valen más que trincheras de piedra.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "José Martí",
+    "book": "Nuestra América",
+    "year": 1891
+  },
+  {
+    "id": 211,
+    "quote": "Hope is the thing with feathers that perches in the soul.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Emily Dickinson",
+    "book": "Poems: Second Series",
+    "year": 1891
+  },
+  {
+    "id": 212,
+    "quote": "Soy un hombre enfermo... Soy un hombre malo. No soy un hombre atractivo.",
+    "lang": "es",
+    "original_lang": "ru",
+    "author": "Fiódor Dostoyevski",
+    "book": "Memorias del subsuelo",
+    "year": 1864
+  },
+  {
+    "id": 213,
+    "quote": "Success is counted sweetest by those who ne'er succeed.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Emily Dickinson",
+    "book": "Poems",
+    "year": 1890
+  },
+  {
+    "id": 214,
+    "quote": "Quien conoce a los demás es sabio; quien se conoce a sí mismo es iluminado.",
+    "lang": "es",
+    "original_lang": "zh",
+    "author": "Lao Tse",
+    "book": "Tao Te Ching",
+    "year": -400
+  },
+  {
+    "id": 215,
+    "quote": "Los hermanos sean unidos porque esa es la ley primera; tengan unión verdadera en cualquier tiempo que sea, porque si entre ellos pelean los devoran los de ajuera.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "José Hernández",
+    "book": "La vuelta de Martín Fierro",
+    "year": 1879
+  },
+  {
+    "id": 216,
+    "quote": "There is no Frigate like a Book to take us Lands away.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Emily Dickinson",
+    "book": "Letters of Emily Dickinson",
+    "year": 1894
+  },
+  {
+    "id": 217,
+    "quote": "Todos tenemos suficiente fuerza para soportar las desgracias ajenas.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "François de La Rochefoucauld",
+    "book": "Máximas",
+    "year": 1665
+  },
+  {
+    "id": 218,
+    "quote": "All right, then, I'll go to hell.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Mark Twain",
+    "book": "Adventures of Huckleberry Finn",
+    "year": 1884
+  },
+  {
+    "id": 219,
+    "quote": "Aquí me pongo a cantar al compás de la vigüela, que el hombre que lo desvela una pena estrordinaria, como la ave solitaria con el cantar se consuela.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "José Hernández",
+    "book": "El gaucho Martín Fierro",
+    "year": 1872
+  },
+  {
+    "id": 220,
+    "quote": "Alguien tenía que haber calumniado a Josef K., pues sin haber hecho nada malo fue detenido una mañana.",
+    "lang": "es",
+    "original_lang": "de",
+    "author": "Franz Kafka",
+    "book": "El proceso",
+    "year": 1925
+  },
+  {
+    "id": 221,
+    "quote": "You don't know about me without you have read a book by the name of The Adventures of Tom Sawyer; but that ain't no matter.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Mark Twain",
+    "book": "Adventures of Huckleberry Finn",
+    "year": 1884
+  },
+  {
+    "id": 222,
+    "quote": "La mente no es un vaso por llenar, sino una lámpara por encender.",
+    "lang": "es",
+    "original_lang": "grc",
+    "author": "Plutarco",
+    "book": "Sobre cómo escuchar",
+    "year": 100
+  },
+  {
+    "id": 223,
+    "quote": "El diablo sabe por diablo, pero más sabe por viejo.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "José Hernández",
+    "book": "La vuelta de Martín Fierro",
+    "year": 1879
+  },
+  {
+    "id": 224,
+    "quote": "Courage is resistance to fear, mastery of fear—not absence of fear.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Mark Twain",
+    "book": "Pudd'nhead Wilson",
+    "year": 1894
+  },
+  {
+    "id": 225,
+    "quote": "El hombre se acostumbra a todo, el muy miserable.",
+    "lang": "es",
+    "original_lang": "ru",
+    "author": "Fiódor Dostoyevski",
+    "book": "Crimen y castigo",
+    "year": 1866
+  },
+  {
+    "id": 226,
+    "quote": "Aprender sin pensar es inútil; pensar sin aprender es peligroso.",
+    "lang": "es",
+    "original_lang": "zh",
+    "author": "Confucio",
+    "book": "Analectas",
+    "year": -475
+  },
+  {
+    "id": 227,
+    "quote": "When in doubt, tell the truth.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Mark Twain",
+    "book": "Following the Equator",
+    "year": 1897
+  },
+  {
+    "id": 228,
+    "quote": "¡Bárbaros, las ideas no se matan!",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Domingo Faustino Sarmiento",
+    "book": "Facundo",
+    "year": 1845
+  },
+  {
+    "id": 229,
+    "quote": "Truth is stranger than fiction, but it is because Fiction is obliged to stick to possibilities; Truth isn't.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Mark Twain",
+    "book": "Following the Equator",
+    "year": 1897
+  },
+  {
+    "id": 230,
+    "quote": "La ausencia disminuye las pasiones mediocres y aumenta las grandes, como el viento apaga las velas y aviva los incendios.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "François de La Rochefoucauld",
+    "book": "Máximas",
+    "year": 1665
+  },
+  {
+    "id": 231,
+    "quote": "Travel is fatal to prejudice, bigotry, and narrow-mindedness.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Mark Twain",
+    "book": "The Innocents Abroad",
+    "year": 1869
+  },
+  {
+    "id": 232,
+    "quote": "Un libro debe ser el hacha que rompa el mar helado dentro de nosotros.",
+    "lang": "es",
+    "original_lang": "de",
+    "author": "Franz Kafka",
+    "book": "Cartas a Oskar Pollak",
+    "year": 1904
+  },
+  {
+    "id": 233,
+    "quote": "No hay viento favorable para el que no sabe a qué puerto se dirige.",
+    "lang": "es",
+    "original_lang": "la",
+    "author": "Séneca",
+    "book": "Cartas a Lucilio",
+    "year": 65
+  },
+  {
+    "id": 234,
+    "quote": "No man, for any considerable period, can wear one face to himself and another to the multitude, without finally getting bewildered as to which may be the true.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Nathaniel Hawthorne",
+    "book": "The Scarlet Letter",
+    "year": 1850
+  },
+  {
+    "id": 235,
+    "quote": "Cuando de nuestro amor la llama apasionada dentro tu pecho amante contemples ya extinguida, ya que solo por ti la vida me es amada, el día en que me faltes me arrancaré la vida.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Medardo Ángel Silva",
+    "book": "El árbol del bien y del mal",
+    "year": 1918
+  },
+  {
+    "id": 236,
+    "quote": "Time flies over us, but leaves its shadow behind.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Nathaniel Hawthorne",
+    "book": "The Marble Faun",
+    "year": 1860
+  },
+  {
+    "id": 237,
+    "quote": "¡Un minuto entero de dicha! ¿Acaso es poco para toda la vida de un hombre?",
+    "lang": "es",
+    "original_lang": "ru",
+    "author": "Fiódor Dostoyevski",
+    "book": "Noches blancas",
+    "year": 1848
+  },
+  {
+    "id": 238,
+    "quote": "Saber lo que se sabe y saber lo que no se sabe: en eso consiste el verdadero conocimiento.",
+    "lang": "es",
+    "original_lang": "zh",
+    "author": "Confucio",
+    "book": "Analectas",
+    "year": -475
+  },
+  {
+    "id": 239,
+    "quote": "I am not afraid of storms, for I am learning how to sail my ship.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Louisa May Alcott",
+    "book": "Little Women",
+    "year": 1868
+  },
+  {
+    "id": 240,
+    "quote": "Pienso, luego existo.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "René Descartes",
+    "book": "Discurso del método",
+    "year": 1637
+  },
+  {
+    "id": 241,
+    "quote": "I'd rather take coffee than compliments just now.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Louisa May Alcott",
+    "book": "Little Women",
+    "year": 1868
+  },
+  {
+    "id": 242,
+    "quote": "Muy cerca de mi ocaso, yo te bendigo, vida, porque nunca me diste ni esperanza fallida, ni trabajos injustos, ni pena inmerecida.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Amado Nervo",
+    "book": "Elevación",
+    "year": 1917
+  },
+  {
+    "id": 243,
+    "quote": "Love is a great beautifier.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Louisa May Alcott",
+    "book": "Little Women",
+    "year": 1868
+  },
+  {
+    "id": 244,
+    "quote": "Allí donde queman libros, acaban quemando también seres humanos.",
+    "lang": "es",
+    "original_lang": "de",
+    "author": "Heinrich Heine",
+    "book": "Almansor",
+    "year": 1821
+  },
+  {
+    "id": 245,
+    "quote": "No es que tengamos poco tiempo, sino que perdemos mucho.",
+    "lang": "es",
+    "original_lang": "la",
+    "author": "Séneca",
+    "book": "Sobre la brevedad de la vida",
+    "year": 49
+  },
+  {
+    "id": 246,
+    "quote": "Knowledge unfits a child to be a slave.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Frederick Douglass",
+    "book": "My Bondage and My Freedom",
+    "year": 1855
+  },
+  {
+    "id": 247,
+    "quote": "Amé, fui amado, el sol acarició mi faz. ¡Vida, nada me debes! ¡Vida, estamos en paz!",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Amado Nervo",
+    "book": "Elevación",
+    "year": 1917
+  },
+  {
+    "id": 248,
+    "quote": "La lectura de todos los buenos libros es como una conversación con las mejores mentes de los siglos pasados.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "René Descartes",
+    "book": "Discurso del método",
+    "year": 1637
+  },
+  {
+    "id": 249,
+    "quote": "From that moment, I understood the pathway from slavery to freedom.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Frederick Douglass",
+    "book": "Narrative of the Life of Frederick Douglass",
+    "year": 1845
+  },
+  {
+    "id": 250,
+    "quote": "En el ser humano todo debe ser hermoso: el rostro, el vestido, el alma y los pensamientos.",
+    "lang": "es",
+    "original_lang": "ru",
+    "author": "Antón Chéjov",
+    "book": "Tío Vania",
+    "year": 1897
+  },
+  {
+    "id": 251,
+    "quote": "Reformarse es vivir.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "José Enrique Rodó",
+    "book": "Motivos de Proteo",
+    "year": 1909
+  },
+  {
+    "id": 252,
+    "quote": "The bird that would soar above the level plain of tradition and prejudice must have strong wings.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Kate Chopin",
+    "book": "The Awakening",
+    "year": 1899
+  },
+  {
+    "id": 253,
+    "quote": "Soñé que era una mariposa, pero al despertar ya no sabía si era un hombre que había soñado ser mariposa o una mariposa que ahora soñaba ser hombre.",
+    "lang": "es",
+    "original_lang": "zh",
+    "author": "Zhuangzi",
+    "book": "Zhuangzi",
+    "year": -300
+  },
+  {
+    "id": 254,
+    "quote": "I would give up the unessential; I would give my money, I would give my life for my children; but I wouldn't give myself.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Kate Chopin",
+    "book": "The Awakening",
+    "year": 1899
+  },
+  {
+    "id": 255,
+    "quote": "Un libro es un espejo: si un simio se asoma a él, no puede reflejarse un apóstol.",
+    "lang": "es",
+    "original_lang": "de",
+    "author": "Georg Christoph Lichtenberg",
+    "book": "Aforismos",
+    "year": 1800
+  },
+  {
+    "id": 256,
+    "quote": "Cuando pones la proa visionaria hacia una estrella y tiendes el ala hacia tal excelsitud inasible, afanoso de perfección y rebelde a la mediocridad, llevas en ti el resorte misterioso de un Ideal.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "José Ingenieros",
+    "book": "El hombre mediocre",
+    "year": 1913
+  },
+  {
+    "id": 257,
+    "quote": "Live all you can; it's a mistake not to.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Henry James",
+    "book": "The Ambassadors",
+    "year": 1903
+  },
+  {
+    "id": 258,
+    "quote": "Sufrimos más a menudo en la imaginación que en la realidad.",
+    "lang": "es",
+    "original_lang": "la",
+    "author": "Séneca",
+    "book": "Cartas a Lucilio",
+    "year": 65
+  },
+  {
+    "id": 259,
+    "quote": "It takes a great deal of history to produce a little literature.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Henry James",
+    "book": "Hawthorne",
+    "year": 1879
+  },
+  {
+    "id": 260,
+    "quote": "Los rutinarios razonan con la lógica de los demás.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "José Ingenieros",
+    "book": "El hombre mediocre",
+    "year": 1913
+  },
+  {
+    "id": 261,
+    "quote": "Hay que comer para vivir y no vivir para comer.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Molière",
+    "book": "El avaro",
+    "year": 1668
+  },
+  {
+    "id": 262,
+    "quote": "Man is not truly one, but truly two.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Robert Louis Stevenson",
+    "book": "Strange Case of Dr Jekyll and Mr Hyde",
+    "year": 1886
+  },
+  {
+    "id": 263,
+    "quote": "Una noche, una noche toda llena de perfumes, de murmullos y de músicas de alas.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "José Asunción Silva",
+    "book": "Poesías",
+    "year": 1908
+  },
+  {
+    "id": 264,
+    "quote": "Si alguna vez necesitas mi vida, ven y tómala.",
+    "lang": "es",
+    "original_lang": "ru",
+    "author": "Antón Chéjov",
+    "book": "La gaviota",
+    "year": 1896
+  },
+  {
+    "id": 265,
+    "quote": "To travel hopefully is a better thing than to arrive, and the true success is to labour.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Robert Louis Stevenson",
+    "book": "Virginibus Puerisque",
+    "year": 1881
+  },
+  {
+    "id": 266,
+    "quote": "El hombre más fuerte del mundo es el que está más solo.",
+    "lang": "es",
+    "original_lang": "no",
+    "author": "Henrik Ibsen",
+    "book": "Un enemigo del pueblo",
+    "year": 1882
+  },
+  {
+    "id": 267,
+    "quote": "En medio del camino de nuestra vida me encontré por una selva oscura, porque la recta vía era perdida.",
+    "lang": "es",
+    "original_lang": "it",
+    "author": "Dante Alighieri",
+    "book": "Divina Comedia",
+    "year": 1320
+  },
+  {
+    "id": 268,
+    "quote": "Wine is bottled poetry.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Robert Louis Stevenson",
+    "book": "The Silverado Squatters",
+    "year": 1883
+  },
+  {
+    "id": 269,
+    "quote": "Caminante, son tus huellas el camino y nada más; caminante, no hay camino, se hace camino al andar.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Antonio Machado",
+    "book": "Campos de Castilla",
+    "year": 1912
+  },
+  {
+    "id": 270,
+    "quote": "Mientras enseñamos, aprendemos.",
+    "lang": "es",
+    "original_lang": "la",
+    "author": "Séneca",
+    "book": "Cartas a Lucilio",
+    "year": 65
+  },
+  {
+    "id": 271,
+    "quote": "When you have eliminated the impossible, whatever remains, however improbable, must be the truth.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Arthur Conan Doyle",
+    "book": "The Sign of the Four",
+    "year": 1890
+  },
+  {
+    "id": 272,
+    "quote": "La razón del más fuerte es siempre la mejor.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Jean de La Fontaine",
+    "book": "Fábulas",
+    "year": 1668
+  },
+  {
+    "id": 273,
+    "quote": "Todo necio confunde valor y precio.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Antonio Machado",
+    "book": "Campos de Castilla",
+    "year": 1912
+  },
+  {
+    "id": 274,
+    "quote": "You see, but you do not observe. The distinction is clear.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Arthur Conan Doyle",
+    "book": "The Adventures of Sherlock Holmes",
+    "year": 1892
+  },
+  {
+    "id": 275,
+    "quote": "It is a capital mistake to theorize before one has data.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Arthur Conan Doyle",
+    "book": "The Adventures of Sherlock Holmes",
+    "year": 1892
+  },
+  {
+    "id": 276,
+    "quote": "Despacito y buena letra, que el hacer las cosas bien importa más que el hacerlas.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Antonio Machado",
+    "book": "Campos de Castilla",
+    "year": 1912
+  },
+  {
+    "id": 277,
+    "quote": "Abandonad toda esperanza los que aquí entráis.",
+    "lang": "es",
+    "original_lang": "it",
+    "author": "Dante Alighieri",
+    "book": "Divina Comedia",
+    "year": 1320
+  },
+  {
+    "id": 278,
+    "quote": "Listen to them—the children of the night. What music they make!",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Bram Stoker",
+    "book": "Dracula",
+    "year": 1897
+  },
+  {
+    "id": 279,
+    "quote": "La fortuna ayuda a los audaces.",
+    "lang": "es",
+    "original_lang": "la",
+    "author": "Virgilio",
+    "book": "Eneida",
+    "year": -19
+  },
+  {
+    "id": 280,
+    "quote": "La brevedad es hermana del talento.",
+    "lang": "es",
+    "original_lang": "ru",
+    "author": "Antón Chéjov",
+    "book": "Cartas",
+    "year": 1889
+  },
+  {
+    "id": 281,
+    "quote": "We learn from failure, not from success!",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Bram Stoker",
+    "book": "Dracula",
+    "year": 1897
+  },
+  {
+    "id": 282,
+    "quote": "Mi infancia son recuerdos de un patio de Sevilla, y un huerto claro donde madura el limonero.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Antonio Machado",
+    "book": "Campos de Castilla",
+    "year": 1912
+  },
+  {
+    "id": 283,
+    "quote": "Nada sirve correr; hay que partir a tiempo.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Jean de La Fontaine",
+    "book": "Fábulas",
+    "year": 1668
+  },
+  {
+    "id": 284,
+    "quote": "Antes que esposa y madre, creo que ante todo soy un ser humano, igual que tú.",
+    "lang": "es",
+    "original_lang": "no",
+    "author": "Henrik Ibsen",
+    "book": "Casa de muñecas",
+    "year": 1879
+  },
+  {
+    "id": 285,
+    "quote": "There are darknesses in life and there are lights, and you are one of the lights, the light of all lights.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Bram Stoker",
+    "book": "Dracula",
+    "year": 1897
+  },
+  {
+    "id": 286,
+    "quote": "Platero es pequeño, peludo, suave; tan blando por fuera, que se diría todo de algodón, que no lleva huesos.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Juan Ramón Jiménez",
+    "book": "Platero y yo",
+    "year": 1914
+  },
+  {
+    "id": 287,
+    "quote": "The mind of man is capable of anything—because everything is in it, all the past as well as all the future.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Joseph Conrad",
+    "book": "Heart of Darkness",
+    "year": 1899
+  },
+  {
+    "id": 288,
+    "quote": "No hay mayor dolor que recordar el tiempo feliz en la miseria.",
+    "lang": "es",
+    "original_lang": "it",
+    "author": "Dante Alighieri",
+    "book": "Divina Comedia",
+    "year": 1320
+  },
+  {
+    "id": 289,
+    "quote": "We live as we dream—alone.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Joseph Conrad",
+    "book": "Heart of Darkness",
+    "year": 1899
+  },
+  {
+    "id": 290,
+    "quote": "Pienso, luego soy —dijo Descartes—. No; siento, luego soy.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Miguel de Unamuno",
+    "book": "Del sentimiento trágico de la vida",
+    "year": 1913
+  },
+  {
+    "id": 291,
+    "quote": "Quizás algún día hasta recordar esto nos resulte grato.",
+    "lang": "es",
+    "original_lang": "la",
+    "author": "Virgilio",
+    "book": "Eneida",
+    "year": -19
+  },
+  {
+    "id": 292,
+    "quote": "The horror! The horror!",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Joseph Conrad",
+    "book": "Heart of Darkness",
+    "year": 1899
+  },
+  {
+    "id": 293,
+    "quote": "Una novela es un espejo que se pasea por un camino real.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Stendhal",
+    "book": "Rojo y negro",
+    "year": 1830
+  },
+  {
+    "id": 294,
+    "quote": "El hombre es un animal afectivo o sentimental antes que racional.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Miguel de Unamuno",
+    "book": "Del sentimiento trágico de la vida",
+    "year": 1913
+  },
+  {
+    "id": 295,
+    "quote": "What do we live for, if it is not to make life less difficult to each other?",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "George Eliot",
+    "book": "Middlemarch",
+    "year": 1871
+  },
+  {
+    "id": 296,
+    "quote": "El amor, la amistad y el respeto no unen a la gente tanto como un odio común hacia algo.",
+    "lang": "es",
+    "original_lang": "ru",
+    "author": "Antón Chéjov",
+    "book": "Cuadernos de notas",
+    "year": 1904
+  },
+  {
+    "id": 297,
+    "quote": "Era en aquellos tiempos en que yo vagaba hambriento por Cristianía, esa extraña ciudad que nadie abandona antes de que haya dejado en él su huella.",
+    "lang": "es",
+    "original_lang": "no",
+    "author": "Knut Hamsun",
+    "book": "Hambre",
+    "year": 1890
+  },
+  {
+    "id": 298,
+    "quote": "Blessed is the man who, having nothing to say, abstains from giving us wordy evidence of the fact.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "George Eliot",
+    "book": "Impressions of Theophrastus Such",
+    "year": 1879
+  },
+  {
+    "id": 299,
+    "quote": "La verdadera ciencia enseña, sobre todo, a dudar y a ser ignorante.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Miguel de Unamuno",
+    "book": "Del sentimiento trágico de la vida",
+    "year": 1913
+  },
+  {
+    "id": 300,
+    "quote": "No man is a hypocrite in his pleasures.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Samuel Johnson",
+    "book": "The Lives of the Most Eminent English Poets",
+    "year": 1779
+  },
+  {
+    "id": 301,
+    "quote": "El amor que mueve el sol y las demás estrellas.",
+    "lang": "es",
+    "original_lang": "it",
+    "author": "Dante Alighieri",
+    "book": "Divina Comedia",
+    "year": 1320
+  },
+  {
+    "id": 302,
+    "quote": "El amor todo lo vence; rindámonos también nosotros al amor.",
+    "lang": "es",
+    "original_lang": "la",
+    "author": "Virgilio",
+    "book": "Bucólicas",
+    "year": -37
+  },
+  {
+    "id": 303,
+    "quote": "Curiosity is one of the permanent and certain characteristics of a vigorous intellect.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Samuel Johnson",
+    "book": "The Rambler",
+    "year": 1751
+  },
+  {
+    "id": 304,
+    "quote": "Los héroes clásicos reflejados en los espejos cóncavos dan el Esperpento.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Ramón María del Valle-Inclán",
+    "book": "Luces de bohemia",
+    "year": 1920
+  },
+  {
+    "id": 305,
+    "quote": "La belleza no es más que la promesa de la felicidad.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Stendhal",
+    "book": "Del amor",
+    "year": 1822
+  },
+  {
+    "id": 306,
+    "quote": "Great works are performed not by strength, but by perseverance.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Samuel Johnson",
+    "book": "The History of Rasselas, Prince of Abissinia",
+    "year": 1759
+  },
+  {
+    "id": 307,
+    "quote": "Hay golpes en la vida, tan fuertes... ¡Yo no sé!",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "César Vallejo",
+    "book": "Los heraldos negros",
+    "year": 1919
+  },
+  {
+    "id": 308,
+    "quote": "Nothing is great or little otherwise than by comparison.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Jonathan Swift",
+    "book": "Gulliver's Travels",
+    "year": 1726
+  },
+  {
+    "id": 309,
+    "quote": "No culpes al espejo si tienes la cara torcida.",
+    "lang": "es",
+    "original_lang": "ru",
+    "author": "Nikolái Gógol",
+    "book": "El inspector",
+    "year": 1836
+  },
+  {
+    "id": 310,
+    "quote": "La vida solo puede comprenderse mirando hacia atrás, pero debe vivirse mirando hacia adelante.",
+    "lang": "es",
+    "original_lang": "da",
+    "author": "Søren Kierkegaard",
+    "book": "Diarios",
+    "year": 1843
+  },
+  {
+    "id": 311,
+    "quote": "Vision is the art of seeing things invisible.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Jonathan Swift",
+    "book": "Thoughts on Various Subjects",
+    "year": 1711
+  },
+  {
+    "id": 312,
+    "quote": "Antes que me hubiera apasionado por mujer alguna, jugué mi corazón al azar y me lo ganó la Violencia.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "José Eustasio Rivera",
+    "book": "La vorágine",
+    "year": 1924
+  },
+  {
+    "id": 313,
+    "quote": "La palabra humana es como un caldero cascado en el que tocamos melodías para hacer bailar a los osos, cuando quisiéramos conmover a las estrellas.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Gustave Flaubert",
+    "book": "Madame Bovary",
+    "year": 1857
+  },
+  {
+    "id": 314,
+    "quote": "Fear of danger is ten thousand times more terrifying than danger itself.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Daniel Defoe",
+    "book": "Robinson Crusoe",
+    "year": 1719
+  },
+  {
+    "id": 315,
+    "quote": "No fuisteis hechos para vivir como brutos, sino para seguir virtud y conocimiento.",
+    "lang": "es",
+    "original_lang": "it",
+    "author": "Dante Alighieri",
+    "book": "Divina Comedia",
+    "year": 1320
+  },
+  {
+    "id": 316,
+    "quote": "Aprovecha el día, confía lo menos posible en el mañana.",
+    "lang": "es",
+    "original_lang": "la",
+    "author": "Horacio",
+    "book": "Odas",
+    "year": -23
+  },
+  {
+    "id": 317,
+    "quote": "All our discontents about what we want appeared to me to spring from the want of thankfulness for what we have.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Daniel Defoe",
+    "book": "Robinson Crusoe",
+    "year": 1719
+  },
+  {
+    "id": 318,
+    "quote": "¡Los devoró la selva!",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "José Eustasio Rivera",
+    "book": "La vorágine",
+    "year": 1924
+  },
+  {
+    "id": 319,
+    "quote": "To err is human; to forgive, divine.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Alexander Pope",
+    "book": "An Essay on Criticism",
+    "year": 1711
+  },
+  {
+    "id": 320,
+    "quote": "El mundo es ansí.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Pío Baroja",
+    "book": "El mundo es ansí",
+    "year": 1912
+  },
+  {
+    "id": 321,
+    "quote": "A little learning is a dang'rous thing; drink deep, or taste not the Pierian spring.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Alexander Pope",
+    "book": "An Essay on Criticism",
+    "year": 1711
+  },
+  {
+    "id": 322,
+    "quote": "Cuanto más tiempo y con más cuidado miramos algo gracioso, más triste se vuelve.",
+    "lang": "es",
+    "original_lang": "ru",
+    "author": "Nikolái Gógol",
+    "book": "Almas muertas",
+    "year": 1842
+  },
+  {
+    "id": 323,
+    "quote": "El secreto de las grandes fortunas sin causa aparente es un crimen olvidado, porque fue cometido con limpieza.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Honoré de Balzac",
+    "book": "Papá Goriot",
+    "year": 1835
+  },
+  {
+    "id": 324,
+    "quote": "¡Pero si no lleva nada puesto!",
+    "lang": "es",
+    "original_lang": "da",
+    "author": "Hans Christian Andersen",
+    "book": "Cuentos contados para niños",
+    "year": 1837
+  },
+  {
+    "id": 325,
+    "quote": "Hope springs eternal in the human breast.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Alexander Pope",
+    "book": "An Essay on Man",
+    "year": 1733
+  },
+  {
+    "id": 326,
+    "quote": "En este mundo traidor nada es verdad ni mentira: todo es según el color del cristal con que se mira.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Ramón de Campoamor",
+    "book": "Doloras",
+    "year": 1846
+  },
+  {
+    "id": 327,
+    "quote": "The proper study of mankind is man.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Alexander Pope",
+    "book": "An Essay on Man",
+    "year": 1733
+  },
+  {
+    "id": 328,
+    "quote": "Es mucho más seguro ser temido que amado, si se ha de carecer de una de las dos cosas.",
+    "lang": "es",
+    "original_lang": "it",
+    "author": "Nicolás Maquiavelo",
+    "book": "El príncipe",
+    "year": 1532
+  },
+  {
+    "id": 329,
+    "quote": "Atrévete a saber; comienza.",
+    "lang": "es",
+    "original_lang": "la",
+    "author": "Horacio",
+    "book": "Epístolas",
+    "year": -20
+  },
+  {
+    "id": 330,
+    "quote": "Cuando me paro a contemplar mi estado y a ver los pasos por do me han traído, hallo, según por do anduve perdido, que a mayor mal pudiera haber llegado.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Garcilaso de la Vega",
+    "book": "Obras de Boscán y algunas de Garcilaso de la Vega",
+    "year": 1543
+  },
+  {
+    "id": 331,
+    "quote": "To strive, to seek, to find, and not to yield.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Alfred, Lord Tennyson",
+    "book": "Poems",
+    "year": 1842
+  },
+  {
+    "id": 332,
+    "quote": "'Tis better to have loved and lost than never to have loved at all.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Alfred, Lord Tennyson",
+    "book": "In Memoriam A.H.H.",
+    "year": 1850
+  },
+  {
+    "id": 333,
+    "quote": "En tanto que de rosa y azucena se muestra la color en vuestro gesto, coged de vuestra alegre primavera el dulce fruto.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Garcilaso de la Vega",
+    "book": "Obras de Boscán y algunas de Garcilaso de la Vega",
+    "year": 1543
+  },
+  {
+    "id": 334,
+    "quote": "¿Qué es un beso? Un punto rosa que se pone sobre la i del verbo amar.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Edmond Rostand",
+    "book": "Cyrano de Bergerac",
+    "year": 1897
+  },
+  {
+    "id": 335,
+    "quote": "The Child is father of the Man.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "William Wordsworth",
+    "book": "Poems, in Two Volumes",
+    "year": 1807
+  },
+  {
+    "id": 336,
+    "quote": "Un nihilista es un hombre que no se inclina ante ninguna autoridad y que no acepta ningún principio como artículo de fe, por mucho respeto que rodee a ese principio.",
+    "lang": "es",
+    "original_lang": "ru",
+    "author": "Iván Turguénev",
+    "book": "Padres e hijos",
+    "year": 1862
+  },
+  {
+    "id": 337,
+    "quote": "¡Dios, qué buen vasallo, si oviesse buen señor!",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Anónimo",
+    "book": "Cantar de mio Cid",
+    "year": 1207
+  },
+  {
+    "id": 338,
+    "quote": "Water, water, every where, nor any drop to drink.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Samuel Taylor Coleridge",
+    "book": "Lyrical Ballads",
+    "year": 1798
+  },
+  {
+    "id": 339,
+    "quote": "Los hombres olvidan más pronto la muerte de su padre que la pérdida de su patrimonio.",
+    "lang": "es",
+    "original_lang": "it",
+    "author": "Nicolás Maquiavelo",
+    "book": "El príncipe",
+    "year": 1532
+  },
+  {
+    "id": 340,
+    "quote": "Soy hombre; nada humano me es ajeno.",
+    "lang": "es",
+    "original_lang": "la",
+    "author": "Terencio",
+    "book": "El atormentador de sí mismo",
+    "year": -163
+  },
+  {
+    "id": 341,
+    "quote": "There is a pleasure in the pathless woods.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Lord Byron",
+    "book": "Childe Harold's Pilgrimage",
+    "year": 1818
+  },
+  {
+    "id": 342,
+    "quote": "El dedo que escribe avanza y, una vez escrito, prosigue; ni toda tu piedad ni tu ingenio lo atraerán para borrar media línea.",
+    "lang": "es",
+    "original_lang": "fa",
+    "author": "Omar Jayam",
+    "book": "Rubaiyat",
+    "year": 1120
+  },
+  {
+    "id": 343,
+    "quote": "De los sos ojos tan fuertemientre llorando, tornava la cabeça e estávalos catando.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Anónimo",
+    "book": "Cantar de mio Cid",
+    "year": 1207
+  },
+  {
+    "id": 344,
+    "quote": "Happiness was but the occasional episode in a general drama of pain.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Thomas Hardy",
+    "book": "The Mayor of Casterbridge",
+    "year": 1886
+  },
+  {
+    "id": 345,
+    "quote": "Durante mucho tiempo me acosté temprano.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Marcel Proust",
+    "book": "Por el camino de Swann",
+    "year": 1913
+  },
+  {
+    "id": 346,
+    "quote": "Quien te alaba con lo que no tienes, sabe que quiere llevarte lo que tienes.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Don Juan Manuel",
+    "book": "El conde Lucanor",
+    "year": 1335
+  },
+  {
+    "id": 347,
+    "quote": "Some people are wise, and some are otherwise.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Tobias Smollett",
+    "book": "The Adventures of Roderick Random",
+    "year": 1748
+  },
+  {
+    "id": 348,
+    "quote": "Todo el mundo ve lo que aparentas ser; pocos experimentan lo que realmente eres.",
+    "lang": "es",
+    "original_lang": "it",
+    "author": "Nicolás Maquiavelo",
+    "book": "El príncipe",
+    "year": 1532
+  },
+  {
+    "id": 349,
+    "quote": "In the country of the blind the one-eyed man is king.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "H. G. Wells",
+    "book": "The Country of the Blind",
+    "year": 1904
+  },
+  {
+    "id": 350,
+    "quote": "Por pobreza nunca desmayéis, pues otros más pobres que vos veréis.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Don Juan Manuel",
+    "book": "El conde Lucanor",
+    "year": 1335
+  },
+  {
+    "id": 351,
+    "quote": "Crean un desierto y lo llaman paz.",
+    "lang": "es",
+    "original_lang": "la",
+    "author": "Tácito",
+    "book": "Agrícola",
+    "year": 98
+  },
+  {
+    "id": 352,
+    "quote": "We are kept keen on the grindstone of pain and necessity.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "H. G. Wells",
+    "book": "The Time Machine",
+    "year": 1895
+  },
+  {
+    "id": 353,
+    "quote": "La naturaleza no es un templo, sino un taller, y el hombre es un obrero en ella.",
+    "lang": "es",
+    "original_lang": "ru",
+    "author": "Iván Turguénev",
+    "book": "Padres e hijos",
+    "year": 1862
+  },
+  {
+    "id": 354,
+    "quote": "Los hijos de Adán son miembros unos de otros, pues en su creación proceden de una misma esencia.",
+    "lang": "es",
+    "original_lang": "fa",
+    "author": "Saadi",
+    "book": "El jardín de las rosas",
+    "year": 1258
+  },
+  {
+    "id": 355,
+    "quote": "There is an ecstasy that marks the summit of life, and beyond which life cannot rise.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Jack London",
+    "book": "The Call of the Wild",
+    "year": 1903
+  },
+  {
+    "id": 356,
+    "quote": "Mucho hace el dinero, mucho es de amar: al torpe hace discreto y hombre de respetar.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Juan Ruiz, Arcipreste de Hita",
+    "book": "Libro de buen amor",
+    "year": 1330
+  },
+  {
+    "id": 357,
+    "quote": "The aim of life was meat. Life itself was meat.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Jack London",
+    "book": "White Fang",
+    "year": 1906
+  },
+  {
+    "id": 358,
+    "quote": "El verdadero viaje de descubrimiento no consiste en buscar nuevos paisajes, sino en tener nuevos ojos.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Marcel Proust",
+    "book": "La prisionera",
+    "year": 1923
+  },
+  {
+    "id": 359,
+    "quote": "No las damas, amor, no gentilezas de caballeros canto enamorados, mas el valor, los hechos, las proezas de aquellos españoles esforzados.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Alonso de Ercilla",
+    "book": "La Araucana",
+    "year": 1569
+  },
+  {
+    "id": 360,
+    "quote": "Isn't it nice to think that tomorrow is a new day with no mistakes in it yet?",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "L. M. Montgomery",
+    "book": "Anne of Green Gables",
+    "year": 1908
+  },
+  {
+    "id": 361,
+    "quote": "Y naufragar me es dulce en este mar.",
+    "lang": "es",
+    "original_lang": "it",
+    "author": "Giacomo Leopardi",
+    "book": "Cantos",
+    "year": 1831
+  },
+  {
+    "id": 362,
+    "quote": "Todo cambia, nada perece.",
+    "lang": "es",
+    "original_lang": "la",
+    "author": "Ovidio",
+    "book": "Las metamorfosis",
+    "year": 8
+  },
+  {
+    "id": 363,
+    "quote": "It's been my experience that you can nearly always enjoy things if you make up your mind firmly that you will.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "L. M. Montgomery",
+    "book": "Anne of Green Gables",
+    "year": 1908
+  },
+  {
+    "id": 364,
+    "quote": "Era yo niño aún cuando me alejaron de la casa paterna para que diera principio a mis estudios en el colegio del doctor Lorenzo María Lleras.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Jorge Isaacs",
+    "book": "María",
+    "year": 1867
+  },
+  {
+    "id": 365,
+    "quote": "If you look the right way, you can see that the whole world is a garden.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Frances Hodgson Burnett",
+    "book": "The Secret Garden",
+    "year": 1911
+  },
+  {
+    "id": 366,
+    "quote": "La ciencia, muchacho, está hecha de errores, pero de errores que conviene cometer porque conducen poco a poco a la verdad.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Jules Verne",
+    "book": "Viaje al centro de la Tierra",
+    "year": 1864
+  },
+  {
+    "id": 367,
+    "quote": "El hábito nos es dado desde lo alto: es el sustituto de la felicidad.",
+    "lang": "es",
+    "original_lang": "ru",
+    "author": "Aleksandr Pushkin",
+    "book": "Eugenio Oneguin",
+    "year": 1833
+  },
+  {
+    "id": 368,
+    "quote": "There is nothing—absolutely nothing—half so much worth doing as simply messing about in boats.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Kenneth Grahame",
+    "book": "The Wind in the Willows",
+    "year": 1908
+  },
+  {
+    "id": 369,
+    "quote": "Dicen que no hablan las plantas, ni las fuentes, ni los pájaros, ni el onda con sus rumores, ni con su brillo los astros.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Rosalía de Castro",
+    "book": "En las orillas del Sar",
+    "year": 1884
+  },
+  {
+    "id": 370,
+    "quote": "Cuando emprendas tu viaje a Ítaca, pide que el camino sea largo, lleno de aventuras, lleno de experiencias.",
+    "lang": "es",
+    "original_lang": "el",
+    "author": "Constantino Cavafis",
+    "book": "Poemas",
+    "year": 1911
+  },
+  {
+    "id": 371,
+    "quote": "All children, except one, grow up.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "J. M. Barrie",
+    "book": "Peter and Wendy",
+    "year": 1911
+  },
+  {
+    "id": 372,
+    "quote": "Tú me quieres alba, me quieres de espumas, me quieres de nácar.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Alfonsina Storni",
+    "book": "El dulce daño",
+    "year": 1918
+  },
+  {
+    "id": 373,
+    "quote": "To die will be an awfully big adventure.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "J. M. Barrie",
+    "book": "Peter and Wendy",
+    "year": 1911
+  },
+  {
+    "id": 374,
+    "quote": "Es humano compadecerse de los afligidos.",
+    "lang": "es",
+    "original_lang": "it",
+    "author": "Giovanni Boccaccio",
+    "book": "Decamerón",
+    "year": 1353
+  },
+  {
+    "id": 375,
+    "quote": "¿Qué es, pues, el tiempo? Si nadie me lo pregunta, lo sé; pero si quiero explicárselo al que me lo pregunta, no lo sé.",
+    "lang": "es",
+    "original_lang": "la",
+    "author": "San Agustín",
+    "book": "Confesiones",
+    "year": 400
+  },
+  {
+    "id": 376,
+    "quote": "The world is a looking-glass, and gives back to every man the reflection of his own face.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "William Makepeace Thackeray",
+    "book": "Vanity Fair",
+    "year": 1848
+  },
+  {
+    "id": 377,
+    "quote": "Su luna de miel fue un largo escalofrío.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Horacio Quiroga",
+    "book": "Cuentos de amor de locura y de muerte",
+    "year": 1917
+  },
+  {
+    "id": 378,
+    "quote": "El mar es todo. Cubre siete décimas partes del globo terrestre; su aliento es puro y sano.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Jules Verne",
+    "book": "Veinte mil leguas de viaje submarino",
+    "year": 1870
+  },
+  {
+    "id": 379,
+    "quote": "There are two ways of spreading light: to be the candle or the mirror that reflects it.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Edith Wharton",
+    "book": "Artemis to Actaeon and Other Verse",
+    "year": 1909
+  },
+  {
+    "id": 380,
+    "quote": "El hombre pisó algo blanduzco, y en seguida sintió la mordedura en el pie.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Horacio Quiroga",
+    "book": "Cuentos de amor de locura y de muerte",
+    "year": 1917
+  },
+  {
+    "id": 381,
+    "quote": "A man's reach should exceed his grasp, or what's a heaven for?",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Robert Browning",
+    "book": "Men and Women",
+    "year": 1855
+  },
+  {
+    "id": 382,
+    "quote": "La inspiración es necesaria en la geometría tanto como en la poesía.",
+    "lang": "es",
+    "original_lang": "ru",
+    "author": "Aleksandr Pushkin",
+    "book": "Pensamientos y notas",
+    "year": 1827
+  },
+  {
+    "id": 383,
+    "quote": "Tienes derecho únicamente a la acción, jamás a sus frutos.",
+    "lang": "es",
+    "original_lang": "sa",
+    "author": "Vyasa",
+    "book": "Bhagavad-gita",
+    "year": -200
+  },
+  {
+    "id": 384,
+    "quote": "How do I love thee? Let me count the ways.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Elizabeth Barrett Browning",
+    "book": "Sonnets from the Portuguese",
+    "year": 1850
+  },
+  {
+    "id": 385,
+    "quote": "Están verdes.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Félix María de Samaniego",
+    "book": "Fábulas en verso castellano",
+    "year": 1781
+  },
+  {
+    "id": 386,
+    "quote": "La filosofía está escrita en ese grandísimo libro que continuamente tenemos abierto ante los ojos: el universo, y está escrito en lengua matemática.",
+    "lang": "es",
+    "original_lang": "it",
+    "author": "Galileo Galilei",
+    "book": "El ensayador",
+    "year": 1623
+  },
+  {
+    "id": 387,
+    "quote": "Books think for me.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Charles Lamb",
+    "book": "The Last Essays of Elia",
+    "year": 1833
+  },
+  {
+    "id": 388,
+    "quote": "En toda adversidad de la fortuna, el género más desdichado de infortunio es haber sido feliz.",
+    "lang": "es",
+    "original_lang": "la",
+    "author": "Boecio",
+    "book": "La consolación de la filosofía",
+    "year": 524
+  },
+  {
+    "id": 389,
+    "quote": "Yo soy otro.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Arthur Rimbaud",
+    "book": "Cartas del vidente",
+    "year": 1871
+  },
+  {
+    "id": 390,
+    "quote": "A good book is the purest essence of a human soul.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Thomas Carlyle",
+    "book": "On Heroes, Hero-Worship, and the Heroic in History",
+    "year": 1841
+  },
+  {
+    "id": 391,
+    "quote": "Si el sabio no aprueba, ¡malo! Si el necio aplaude, ¡peor!",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Tomás de Iriarte",
+    "book": "Fábulas literarias",
+    "year": 1782
+  },
+  {
+    "id": 392,
+    "quote": "The true University of these days is a Collection of Books.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Thomas Carlyle",
+    "book": "On Heroes, Hero-Worship, and the Heroic in History",
+    "year": 1841
+  },
+  {
+    "id": 393,
+    "quote": "Nuestras pasiones son como niños: cuanto más se les cede, más exigen.",
+    "lang": "es",
+    "original_lang": "ru",
+    "author": "Mijaíl Lérmontov",
+    "book": "Un héroe de nuestro tiempo",
+    "year": 1840
+  },
+  {
+    "id": 394,
+    "quote": "Ask yourself whether you are happy, and you cease to be so.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "John Stuart Mill",
+    "book": "Autobiography",
+    "year": 1873
+  },
+  {
+    "id": 395,
+    "quote": "Todo lo excelso es tan difícil como raro.",
+    "lang": "es",
+    "original_lang": "la",
+    "author": "Baruch Spinoza",
+    "book": "Ética",
+    "year": 1677
+  },
+  {
+    "id": 396,
+    "quote": "If all mankind minus one were of one opinion, and only one person were of the contrary opinion, mankind would be no more justified in silencing that one person, than he, if he had the power, would be justified in silencing mankind.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "John Stuart Mill",
+    "book": "On Liberty",
+    "year": 1859
+  },
+  {
+    "id": 397,
+    "quote": "La música compone los ánimos descompuestos y alivia los trabajos que nacen del espíritu.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Miguel de Cervantes",
+    "book": "Don Quijote de la Mancha",
+    "year": 1605
+  },
+  {
+    "id": 398,
+    "quote": "Había una vez... —¡Un rey! —dirán en seguida mis pequeños lectores. No, muchachos, os habéis equivocado. Había una vez un trozo de madera.",
+    "lang": "es",
+    "original_lang": "it",
+    "author": "Carlo Collodi",
+    "book": "Las aventuras de Pinocho",
+    "year": 1883
+  },
+  {
+    "id": 399,
+    "quote": "Si tienes un jardín y una biblioteca, nada te falta.",
+    "lang": "es",
+    "original_lang": "la",
+    "author": "Marco Tulio Cicerón",
+    "book": "Cartas a los familiares",
+    "year": -46
+  },
+  {
+    "id": 400,
+    "quote": "Oh, what a tangled web we weave, when first we practise to deceive!",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Walter Scott",
+    "book": "Marmion",
+    "year": 1808
+  },
+  {
+    "id": 401,
+    "quote": "El mayor truco del diablo es persuadirnos de que no existe.",
+    "lang": "es",
+    "original_lang": "fr",
+    "author": "Charles Baudelaire",
+    "book": "El esplín de París",
+    "year": 1869
+  },
+  {
+    "id": 402,
+    "quote": "El hombre nace bárbaro; redímese de bestia cultivándose.",
+    "lang": "es",
+    "original_lang": "es",
+    "author": "Baltasar Gracián",
+    "book": "Oráculo manual y arte de prudencia",
+    "year": 1647
+  },
+  {
+    "id": 403,
+    "quote": "There is a certain relief in change, even though it be from bad to worse.",
+    "lang": "en",
+    "original_lang": "en",
+    "author": "Washington Irving",
+    "book": "Tales of a Traveller",
+    "year": 1824
+  }
+]
