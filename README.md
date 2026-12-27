@@ -1,5 +1,5 @@
 <!-- DAILY-QUOTE:START -->
-> *“Hay que comer para vivir y no vivir para comer.”*
+> *“No hay libro tan malo que no tenga algo bueno.”*
 >
-> — **Molière**, *El avaro* (1668)
+> — **Miguel de Cervantes**, *Don Quijote de la Mancha* (1615)
 <!-- DAILY-QUOTE:END -->
