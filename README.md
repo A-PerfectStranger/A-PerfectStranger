@@ -1,5 +1,5 @@
 <!-- DAILY-QUOTE:START -->
-> *“No hay libro tan malo que no tenga algo bueno.”*
+> *“I wish, as well as every body else, to be perfectly happy; but, like every body else, it must be in my own way.”*
 >
-> — **Miguel de Cervantes**, *Don Quijote de la Mancha* (1615)
+> — **Jane Austen**, *Sense and Sensibility* (1811)
 <!-- DAILY-QUOTE:END -->
