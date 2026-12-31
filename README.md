@@ -1,5 +1,5 @@
 <!-- DAILY-QUOTE:START -->
-> *“Como la generación de las hojas, así la de los hombres: unas hojas las tira el viento a tierra y otras las hace brotar la selva frondosa al llegar la primavera.”*
+> *“Beware; for I am fearless, and therefore powerful.”*
 >
-> — **Homero**, *La Ilíada* (750 a. C.)
+> — **Mary Shelley**, *Frankenstein* (1818)
 <!-- DAILY-QUOTE:END -->
