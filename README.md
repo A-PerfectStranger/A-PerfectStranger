@@ -1,5 +1,5 @@
 <!-- DAILY-QUOTE:START -->
-> *“Beware; for I am fearless, and therefore powerful.”*
+> *“La ingratitud es hija de la soberbia.”*
 >
-> — **Mary Shelley**, *Frankenstein* (1818)
+> — **Miguel de Cervantes**, *Don Quijote de la Mancha* (1615)
 <!-- DAILY-QUOTE:END -->
